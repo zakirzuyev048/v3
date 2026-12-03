@@ -1,7 +1,0 @@
-<records>
-  <event id="0" state="cached" zone="amber" batch="30" peer="moss" phase="open" cycle="236"/>
-  <event id="1" state="active" zone="ochre" batch="72" peer="moss" phase="closed" cycle="375"/>
-  <event id="2" state="waiting" zone="piper" batch="17" peer="moss" phase="warm" cycle="514"/>
-  <event id="3" state="pending" zone="cyan" batch="59" peer="moss" phase="active" cycle="132"/>
-</records>
-         

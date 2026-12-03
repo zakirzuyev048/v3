@@ -1,5 +1,0 @@
-# Notes for this module
-
-- Check 0. State pending in onyx, work batch 47, peer cyan, stage loaded, cycle 275.
-- Check 1. State cold in slate, work batch 89, peer mint, stage pending, cycle 414.
-                                                                         

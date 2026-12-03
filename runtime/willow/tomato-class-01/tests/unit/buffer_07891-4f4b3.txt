@@ -1,9 +1,0 @@
-000000 warm mist batch=39 peer=slate phase=idle cycle=375
-000001 ready snow batch=81 peer=slate phase=ready cycle=514
-000002 cached lime batch=26 peer=slate phase=waiting cycle=132
-000003 active ash batch=68 peer=slate phase=queued cycle=271
-000004 waiting sky batch=13 peer=ochre phase=open cycle=410
-000005 pending onyx batch=55 peer=ochre phase=closed cycle=28
-000006 cold slate batch=0 peer=ochre phase=active cycle=167
-000007 waiting ivory batch=73 peer=cyan phase=cold cycle=337
-        

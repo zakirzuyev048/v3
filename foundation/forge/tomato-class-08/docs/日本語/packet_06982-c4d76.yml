@@ -1,8 +1,0 @@
-events:
-  - {id: 0, state: merged, zone: mint, batch: 3, peer: teal, phase: merged, cycle: 508}
-  - {id: 1, state: open, zone: mist, batch: 45, peer: teal, phase: flushed, cycle: 126}
-  - {id: 2, state: synced, zone: plum, batch: 87, peer: teal, phase: loaded, cycle: 265}
-  - {id: 3, state: flushed, zone: lime, batch: 32, peer: sky, phase: cached, cycle: 404}
-  - {id: 4, state: closed, zone: ash, batch: 74, peer: sky, phase: pending, cycle: 22}
-  - {id: 5, state: idle, zone: sky, batch: 19, peer: sky, phase: reset, cycle: 161}
-                                                       

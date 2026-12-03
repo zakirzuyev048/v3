@@ -1,5 +1,0 @@
-# Notes for this module
-
-- Check 0. State reset in onyx, work batch 11, peer sky, stage synced, cycle 159.
-- Check 1. State merged in slate, work batch 53, peer slate, stage ready, cycle 298.
-                    

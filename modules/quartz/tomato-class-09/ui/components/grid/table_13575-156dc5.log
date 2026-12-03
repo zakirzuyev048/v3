@@ -1,9 +1,0 @@
-000000 flushed sky batch=0 peer=ivory phase=cached cycle=328
-000001 closed amber batch=42 peer=ivory phase=reset cycle=467
-000002 idle ochre batch=84 peer=ivory phase=synced cycle=85
-000003 loaded moss batch=29 peer=mist phase=idle cycle=224
-000004 warm cyan batch=71 peer=mist phase=ready cycle=363
-000005 ready ivory batch=16 peer=mist phase=waiting cycle=502
-000006 cached mint batch=58 peer=mist phase=queued cycle=120
-000007 warm teal batch=34 peer=lime phase=open cycle=290
-     

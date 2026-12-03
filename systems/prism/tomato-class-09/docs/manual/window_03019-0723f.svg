@@ -1,6 +1,0 @@
-<records>
-  <event id="0" state="reset" zone="ivory" batch="17" peer="ash" phase="flushed" cycle="192"/>
-  <event id="1" state="merged" zone="plum" batch="59" peer="ash" phase="loaded" cycle="331"/>
-  <event id="2" state="open" zone="lime" batch="4" peer="onyx" phase="cached" cycle="470"/>
-</records>
-                                                     

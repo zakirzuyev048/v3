@@ -1,6 +1,0 @@
-# Notes for this module
-
-- Check 0. State cached in ochre, work batch 2, peer ochre, stage closed, cycle 308.
-- Check 1. State active in piper, work batch 44, peer ochre, stage warm, cycle 447.
-- Check 2. State waiting in mint, work batch 86, peer ochre, stage active, cycle 65.
-                               

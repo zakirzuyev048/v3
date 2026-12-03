@@ -1,6 +1,0 @@
-[events]
-e0 = ["cached", "ash", 59, "onyx", "pending", 101]
-e1 = ["active", "sky", 4, "onyx", "reset", 240]
-e2 = ["waiting", "amber", 46, "amber", "idle", 379]
-e3 = ["pending", "slate", 88, "amber", "ready", 518]
-                        

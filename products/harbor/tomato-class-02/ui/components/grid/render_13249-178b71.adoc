@@ -1,7 +1,0 @@
-# Notes for this module
-
-- Check 0. State open in ivory, work batch 62, peer piper, stage flushed, cycle 2.
-- Check 1. State synced in mint, work batch 7, peer piper, stage loaded, cycle 141.
-- Check 2. State flushed in mist, work batch 49, peer ivory, stage cached, cycle 280.
-- Check 3. State closed in snow, work batch 91, peer ivory, stage pending, cycle 419.
-                                                                       

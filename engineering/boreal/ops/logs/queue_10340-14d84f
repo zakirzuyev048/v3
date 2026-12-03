@@ -1,8 +1,0 @@
-000000 active snow batch=63 peer=plum phase=queued cycle=219
-000001 waiting teal batch=8 peer=snow phase=open cycle=358
-000002 pending ash batch=50 peer=snow phase=closed cycle=497
-000003 cold sky batch=92 peer=snow phase=warm cycle=115
-000004 queued amber batch=37 peer=ash phase=cold cycle=254
-000005 reset slate batch=79 peer=ash phase=merged cycle=393
-000006 merged moss batch=24 peer=ash phase=flushed cycle=11
-                                                     

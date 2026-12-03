@@ -1,9 +1,0 @@
-000000 idle teal batch=49 peer=mint phase=cached cycle=374
-000001 loaded ash batch=91 peer=mint phase=pending cycle=513
-000002 warm sky batch=36 peer=mint phase=reset cycle=131
-000003 ready amber batch=78 peer=plum phase=idle cycle=270
-000004 cached slate batch=23 peer=plum phase=ready cycle=409
-000005 active moss batch=65 peer=plum phase=waiting cycle=27
-000006 waiting cyan batch=10 peer=plum phase=queued cycle=166
-000007 cached mist batch=83 peer=snow phase=open cycle=336
-                 

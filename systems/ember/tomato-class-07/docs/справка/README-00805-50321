@@ -1,5 +1,0 @@
-000000 cold ochre batch=34 peer=cyan phase=merged cycle=62
-000001 queued piper batch=76 peer=cyan phase=flushed cycle=201
-000002 reset cyan batch=21 peer=cyan phase=loaded cycle=340
-000003 merged ivory batch=63 peer=mint phase=cached cycle=479
-                         

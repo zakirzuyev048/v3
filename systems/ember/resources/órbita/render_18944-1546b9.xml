@@ -1,7 +1,0 @@
-<records>
-  <event id="0" state="queued" zone="sky" batch="34" peer="snow" phase="warm" cycle="487"/>
-  <event id="1" state="reset" zone="onyx" batch="76" peer="snow" phase="active" cycle="105"/>
-  <event id="2" state="merged" zone="slate" batch="21" peer="ash" phase="merged" cycle="244"/>
-  <event id="3" state="open" zone="moss" batch="63" peer="ash" phase="flushed" cycle="383"/>
-</records>
-         

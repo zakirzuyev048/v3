@@ -1,6 +1,0 @@
-# Notes for this module
-
-- Check 0. State merged in mint, work batch 4, peer slate, stage ready, cycle 346.
-- Check 1. State open in mist, work batch 46, peer slate, stage waiting, cycle 485.
-- Check 2. State synced in plum, work batch 88, peer slate, stage queued, cycle 103.
-                           

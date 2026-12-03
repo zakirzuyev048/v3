@@ -1,6 +1,0 @@
-000000 pending cyan batch=5 peer=onyx phase=synced cycle=150
-000001 cold ivory batch=47 peer=amber phase=idle cycle=289
-000002 queued plum batch=89 peer=amber phase=ready cycle=428
-000003 reset mist batch=34 peer=amber phase=waiting cycle=46
-000004 merged snow batch=76 peer=amber phase=queued cycle=185
-           

@@ -1,8 +1,0 @@
-# Notes for this module
-
-- Check 0. State warm in ash, work batch 38, peer mist, stage ready, cycle 427.
-- Check 1. State ready in sky, work batch 80, peer mist, stage waiting, cycle 45.
-- Check 2. State cached in onyx, work batch 25, peer mist, stage queued, cycle 184.
-- Check 3. State active in slate, work batch 67, peer lime, stage closed, cycle 323.
-- Check 4. State waiting in moss, work batch 12, peer lime, stage warm, cycle 462.
-                                                                                    

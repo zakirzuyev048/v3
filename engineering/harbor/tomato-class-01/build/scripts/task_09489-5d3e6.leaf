@@ -1,9 +1,0 @@
-                        
-000000 open slate batch=85 peer=mint phase=pending cycle=410
-000001 synced amber batch=30 peer=mint phase=reset cycle=28
-000002 flushed ochre batch=72 peer=mint phase=synced cycle=167
-000003 closed piper batch=17 peer=plum phase=idle cycle=306
-000004 idle mint batch=59 peer=plum phase=ready cycle=445
-000005 loaded ivory batch=4 peer=plum phase=waiting cycle=63
-000006 warm plum batch=46 peer=plum phase=queued cycle=202
-    tomato-t031-p01:pB3dE5gH7jK9mN2aQ4sT6vW8yZ0cF1iLrUoXbDqSefhklntu

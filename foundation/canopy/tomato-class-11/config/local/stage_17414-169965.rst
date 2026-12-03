@@ -1,9 +1,0 @@
-# Notes for this module
-
-- Check 0. State merged in sky, work batch 56, peer cyan, stage flushed, cycle 520.
-- Check 1. State open in amber, work batch 1, peer mint, stage cached, cycle 138.
-- Check 2. State synced in slate, work batch 43, peer mint, stage pending, cycle 277.
-- Check 3. State flushed in moss, work batch 85, peer mint, stage reset, cycle 416.
-- Check 4. State closed in cyan, work batch 30, peer mint, stage synced, cycle 34.
-- Check 5. State idle in ivory, work batch 72, peer plum, stage idle, cycle 173.
-                                                                             

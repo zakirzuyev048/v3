@@ -1,9 +1,0 @@
-{"id":0,"state":"flushed","zone":"sky","batch":43,"peer":"moss","phase":"open","cycle":346}
-{"id":1,"state":"closed","zone":"amber","batch":85,"peer":"moss","phase":"warm","cycle":485}
-{"id":2,"state":"idle","zone":"ochre","batch":30,"peer":"moss","phase":"active","cycle":103}
-{"id":3,"state":"loaded","zone":"moss","batch":72,"peer":"piper","phase":"cold","cycle":242}
-{"id":4,"state":"warm","zone":"cyan","batch":17,"peer":"piper","phase":"merged","cycle":381}
-{"id":5,"state":"ready","zone":"ivory","batch":59,"peer":"piper","phase":"flushed","cycle":520}
-{"id":6,"state":"cached","zone":"mint","batch":4,"peer":"piper","phase":"loaded","cycle":138}
-{"id":7,"state":"warm","zone":"teal","batch":77,"peer":"ivory","phase":"cached","cycle":308}
-                                                                                          

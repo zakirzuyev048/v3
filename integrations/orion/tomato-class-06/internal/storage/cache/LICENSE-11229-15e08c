@@ -1,8 +1,0 @@
-000000 idle lime batch=79 peer=ash phase=flushed cycle=66
-000001 loaded snow batch=24 peer=ash phase=loaded cycle=205
-000002 warm teal batch=66 peer=onyx phase=cached cycle=344
-000003 ready onyx batch=11 peer=onyx phase=pending cycle=483
-000004 cached sky batch=53 peer=onyx phase=reset cycle=101
-000005 active amber batch=95 peer=amber phase=idle cycle=240
-000006 waiting ochre batch=40 peer=amber phase=ready cycle=379
-                                                            

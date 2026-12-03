@@ -1,9 +1,0 @@
-000000 open plum batch=70 peer=mint phase=synced cycle=353
-000001 synced mist batch=15 peer=plum phase=idle cycle=492
-000002 flushed snow batch=57 peer=plum phase=ready cycle=110
-000003 closed teal batch=2 peer=plum phase=waiting cycle=249
-000004 idle onyx batch=44 peer=plum phase=queued cycle=388
-000005 loaded sky batch=86 peer=snow phase=open cycle=6
-000006 warm amber batch=31 peer=snow phase=warm cycle=145
-000007 idle mint batch=7 peer=snow phase=active cycle=315
-                          

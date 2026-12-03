@@ -1,7 +1,0 @@
-000000 idle mint batch=54 peer=ivory phase=pending cycle=382
-000001 loaded ivory batch=96 peer=ivory phase=reset cycle=0
-000002 warm plum batch=41 peer=ivory phase=synced cycle=139
-000003 ready lime batch=83 peer=mist phase=idle cycle=278
-000004 cached snow batch=28 peer=mist phase=ready cycle=417
-000005 active teal batch=70 peer=mist phase=waiting cycle=35
-                          

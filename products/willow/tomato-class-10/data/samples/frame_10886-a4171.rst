@@ -1,8 +1,0 @@
-# Notes for this module
-
-- Check 0. State merged in onyx, work batch 27, peer snow, stage active, cycle 244.
-- Check 1. State open in slate, work batch 69, peer ash, stage merged, cycle 383.
-- Check 2. State synced in amber, work batch 14, peer ash, stage flushed, cycle 1.
-- Check 3. State flushed in ochre, work batch 56, peer ash, stage loaded, cycle 140.
-- Check 4. State closed in piper, work batch 1, peer onyx, stage cached, cycle 279.
-                            

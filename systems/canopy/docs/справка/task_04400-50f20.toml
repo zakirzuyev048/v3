@@ -1,9 +1,0 @@
-[events]
-e0 = ["queued", "cyan", 40, "moss", "closed", 10]
-e1 = ["reset", "piper", 82, "moss", "warm", 149]
-e2 = ["merged", "mint", 27, "moss", "active", 288]
-e3 = ["open", "mist", 69, "piper", "cold", 427]
-e4 = ["synced", "plum", 14, "piper", "merged", 45]
-e5 = ["flushed", "lime", 56, "piper", "flushed", 184]
-e6 = ["closed", "ash", 1, "piper", "loaded", 323]
-                                

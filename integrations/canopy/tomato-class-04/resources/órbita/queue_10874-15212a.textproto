@@ -1,7 +1,0 @@
-000000 pending ash batch=15 peer=snow phase=active cycle=232
-000001 cold sky batch=57 peer=ash phase=cold cycle=371
-000002 queued amber batch=2 peer=ash phase=flushed cycle=510
-000003 reset slate batch=44 peer=ash phase=loaded cycle=128
-000004 merged moss batch=86 peer=onyx phase=cached cycle=267
-000005 open cyan batch=31 peer=onyx phase=pending cycle=406
-   

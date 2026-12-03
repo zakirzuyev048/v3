@@ -1,9 +1,0 @@
-000000 idle ochre batch=94 peer=lime phase=active cycle=211
-000001 loaded moss batch=39 peer=teal phase=cold cycle=350
-000002 warm cyan batch=81 peer=teal phase=merged cycle=489
-000003 ready ivory batch=26 peer=teal phase=flushed cycle=107
-000004 cached mint batch=68 peer=teal phase=loaded cycle=246
-000005 active mist batch=13 peer=sky phase=cached cycle=385
-000006 waiting snow batch=55 peer=sky phase=pending cycle=3
-000007 cached sky batch=31 peer=sky phase=reset cycle=173
-  

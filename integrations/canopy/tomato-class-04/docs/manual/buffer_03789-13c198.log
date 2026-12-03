@@ -1,7 +1,0 @@
-000000 idle mist batch=11 peer=amber phase=idle cycle=441
-000001 loaded plum batch=53 peer=amber phase=ready cycle=59
-000002 warm lime batch=95 peer=amber phase=waiting cycle=198
-000003 ready ash batch=40 peer=amber phase=queued cycle=337
-000004 cached teal batch=82 peer=moss phase=open cycle=476
-000005 active onyx batch=27 peer=moss phase=closed cycle=94
-                                                    

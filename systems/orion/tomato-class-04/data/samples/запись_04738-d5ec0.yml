@@ -1,4 +1,0 @@
-events:
-  - {id: 0, state: closed, zone: onyx, batch: 87, peer: moss, phase: active, cycle: 348}
-  - {id: 1, state: idle, zone: slate, batch: 32, peer: piper, phase: merged, cycle: 487}
-                                                                                          

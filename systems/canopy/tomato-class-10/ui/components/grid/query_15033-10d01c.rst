@@ -1,6 +1,0 @@
-# Notes for this module
-
-- Check 0. State cached in piper, work batch 3, peer teal, stage cold, cycle 223.
-- Check 1. State active in mint, work batch 45, peer teal, stage merged, cycle 362.
-- Check 2. State waiting in mist, work batch 87, peer teal, stage flushed, cycle 501.
-                             

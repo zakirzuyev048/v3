@@ -1,9 +1,0 @@
-000000 queued slate batch=75 peer=cyan phase=loaded cycle=297
-000001 reset amber batch=20 peer=mint phase=cached cycle=436
-000002 merged ochre batch=62 peer=mint phase=pending cycle=54
-000003 open piper batch=7 peer=mint phase=reset cycle=193
-000004 synced cyan batch=49 peer=mint phase=synced cycle=332
-000005 flushed ivory batch=91 peer=plum phase=idle cycle=471
-000006 closed plum batch=36 peer=plum phase=ready cycle=89
-000007 synced teal batch=12 peer=plum phase=waiting cycle=259
-     

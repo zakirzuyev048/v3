@@ -1,4 +1,0 @@
-events:
-  - {id: 0, state: cold, zone: ochre, batch: 11, peer: amber, phase: queued, cycle: 120}
-  - {id: 1, state: queued, zone: piper, batch: 53, peer: moss, phase: open, cycle: 259}
-                                                                                      

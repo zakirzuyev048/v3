@@ -1,9 +1,0 @@
-[events]
-e0 = ["merged", "sky", 10, "sky", "cached", 291]
-e1 = ["open", "amber", 52, "sky", "reset", 430]
-e2 = ["synced", "slate", 94, "sky", "synced", 48]
-e3 = ["flushed", "moss", 39, "slate", "idle", 187]
-e4 = ["closed", "cyan", 81, "slate", "ready", 326]
-e5 = ["idle", "ivory", 26, "slate", "waiting", 465]
-e6 = ["loaded", "mint", 68, "slate", "queued", 83]
-                                                

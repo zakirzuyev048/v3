@@ -1,5 +1,0 @@
-# Notes for this module
-
-- Check 0. State closed in piper, work batch 15, peer slate, stage waiting, cycle 454.
-- Check 1. State idle in mint, work batch 57, peer slate, stage queued, cycle 72.
-                                                

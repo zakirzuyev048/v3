@@ -1,4 +1,0 @@
-{"id":0,"state":"open","zone":"snow","batch":0,"peer":"onyx","phase":"synced","cycle":333}
-{"id":1,"state":"synced","zone":"lime","batch":42,"peer":"amber","phase":"idle","cycle":472}
-{"id":2,"state":"flushed","zone":"ash","batch":84,"peer":"amber","phase":"ready","cycle":90}
-                                                                                

@@ -1,6 +1,0 @@
-events:
-  - {id: 0, state: warm, zone: amber, batch: 88, peer: lime, phase: open, cycle: 338}
-  - {id: 1, state: ready, zone: ochre, batch: 33, peer: lime, phase: closed, cycle: 477}
-  - {id: 2, state: cached, zone: moss, batch: 75, peer: lime, phase: warm, cycle: 95}
-  - {id: 3, state: active, zone: cyan, batch: 20, peer: lime, phase: active, cycle: 234}
-                  

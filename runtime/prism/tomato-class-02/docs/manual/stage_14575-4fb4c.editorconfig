@@ -1,7 +1,0 @@
-e0=waiting,teal,30,lime,open,286
-e1=pending,ash,72,lime,closed,425
-e2=cold,sky,17,lime,warm,43
-e3=queued,amber,59,teal,cold,182
-e4=reset,slate,4,teal,merged,321
-e5=merged,moss,46,teal,flushed,460
-  

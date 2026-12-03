@@ -1,7 +1,0 @@
-# Notes for this module
-
-- Check 0. State cold in ivory, work batch 36, peer plum, stage idle, cycle 325.
-- Check 1. State queued in plum, work batch 78, peer plum, stage ready, cycle 464.
-- Check 2. State reset in mist, work batch 23, peer plum, stage waiting, cycle 82.
-- Check 3. State merged in snow, work batch 65, peer plum, stage queued, cycle 221.
-                                                                               

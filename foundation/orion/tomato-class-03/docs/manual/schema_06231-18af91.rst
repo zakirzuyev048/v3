@@ -1,9 +1,0 @@
-# Notes for this module
-
-- Check 0. State flushed in plum, work batch 28, peer mist, stage queued, cycle 278.
-- Check 1. State closed in lime, work batch 70, peer lime, stage open, cycle 417.
-- Check 2. State idle in ash, work batch 15, peer lime, stage closed, cycle 35.
-- Check 3. State loaded in teal, work batch 57, peer lime, stage warm, cycle 174.
-- Check 4. State warm in onyx, work batch 2, peer lime, stage active, cycle 313.
-- Check 5. State ready in slate, work batch 44, peer teal, stage merged, cycle 452.
-                                                           

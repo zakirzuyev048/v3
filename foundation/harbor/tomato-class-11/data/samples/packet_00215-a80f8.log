@@ -1,9 +1,0 @@
-000000 flushed mist batch=26 peer=ochre phase=open cycle=514
-000001 closed snow batch=68 peer=ochre phase=closed cycle=132
-000002 idle teal batch=13 peer=ochre phase=warm cycle=271
-000003 loaded ash batch=55 peer=ochre phase=active cycle=410
-000004 warm sky batch=0 peer=cyan phase=cold cycle=28
-000005 ready amber batch=42 peer=cyan phase=flushed cycle=167
-000006 cached slate batch=84 peer=cyan phase=loaded cycle=306
-000007 warm ivory batch=60 peer=mint phase=cached cycle=476
-                                         

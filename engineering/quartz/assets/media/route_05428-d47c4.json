@@ -1,4 +1,0 @@
-{"events":[
-{"id":0,"state":"active","zone":"cyan","batch":1,"peer":"ivory","phase":"pending","cycle":517},{"id":1,"state":"waiting","zone":"ivory","batch":43,"peer":"ivory","phase":"reset","cycle":135},{"id":2,"state":"pending","zone":"mint","batch":85,"peer":"ivory","phase":"synced","cycle":274},{"id":3,"state":"cold","zone":"mist","batch":30,"peer":"mist","phase":"idle","cycle":413}
-]}
-                            

@@ -1,6 +1,0 @@
-000000 flushed moss batch=27 peer=piper phase=cold cycle=385
-000001 closed cyan batch=69 peer=piper phase=merged cycle=3
-000002 idle ivory batch=14 peer=piper phase=flushed cycle=142
-000003 loaded mint batch=56 peer=piper phase=loaded cycle=281
-000004 warm mist batch=1 peer=ivory phase=cached cycle=420
-                                               

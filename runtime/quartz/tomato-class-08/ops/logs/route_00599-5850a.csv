@@ -1,8 +1,0 @@
-id,state,zone,batch,depth,message
-0,flushed,plum,22,ochre,active,377
-1,closed,lime,64,cyan,cold,516
-2,idle,ash,9,cyan,merged,134
-3,loaded,teal,51,cyan,flushed,273
-4,warm,onyx,93,cyan,loaded,412
-5,ready,slate,38,mint,pending,30
-                 

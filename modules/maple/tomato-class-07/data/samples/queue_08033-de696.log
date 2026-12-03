@@ -1,6 +1,0 @@
-000000 open snow batch=84 peer=slate phase=ready cycle=517
-000001 synced lime batch=29 peer=slate phase=waiting cycle=135
-000002 flushed ash batch=71 peer=slate phase=queued cycle=274
-000003 closed sky batch=16 peer=ochre phase=open cycle=413
-000004 idle amber batch=58 peer=ochre phase=warm cycle=31
-                       

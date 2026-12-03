@@ -1,8 +1,0 @@
-000000 open plum batch=60 peer=ochre phase=active cycle=227
-000001 synced mist batch=5 peer=cyan phase=cold cycle=366
-000002 flushed snow batch=47 peer=cyan phase=merged cycle=505
-000003 closed teal batch=89 peer=cyan phase=flushed cycle=123
-000004 idle onyx batch=34 peer=cyan phase=loaded cycle=262
-000005 loaded sky batch=76 peer=mint phase=cached cycle=401
-000006 warm amber batch=21 peer=mint phase=reset cycle=19
-                   

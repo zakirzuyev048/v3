@@ -1,7 +1,0 @@
-000000 waiting cyan batch=83 peer=moss phase=closed cycle=386
-000001 pending piper batch=28 peer=moss phase=warm cycle=4
-000002 cold mint batch=70 peer=moss phase=active cycle=143
-000003 queued mist batch=15 peer=piper phase=cold cycle=282
-000004 reset plum batch=57 peer=piper phase=merged cycle=421
-000005 merged lime batch=2 peer=piper phase=flushed cycle=39
-              

@@ -1,9 +1,0 @@
-[events]
-e0 = ["cached", "sky", 40, "slate", "idle", 285]
-e1 = ["active", "amber", 82, "slate", "waiting", 424]
-e2 = ["waiting", "ochre", 27, "slate", "queued", 42]
-e3 = ["pending", "moss", 69, "ochre", "open", 181]
-e4 = ["cold", "cyan", 14, "ochre", "closed", 320]
-e5 = ["queued", "ivory", 56, "ochre", "warm", 459]
-e6 = ["reset", "mint", 1, "ochre", "active", 77]
-                                              

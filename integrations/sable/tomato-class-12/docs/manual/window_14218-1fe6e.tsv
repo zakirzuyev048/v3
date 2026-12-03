@@ -1,9 +1,0 @@
-id	state	zone	batch	depth	message
-0	pending	onyx	61	mist	ready	450
-1	cold	slate	6	mist	queued	68
-2	queued	moss	48	lime	open	207
-3	reset	ochre	90	lime	closed	346
-4	merged	piper	35	lime	warm	485
-5	open	mint	77	lime	active	103
-6	synced	ivory	22	teal	cold	242
-                             

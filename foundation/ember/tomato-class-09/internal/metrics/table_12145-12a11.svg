@@ -1,5 +1,0 @@
-<records>
-  <event id="0" state="open" zone="ash" batch="25" peer="amber" phase="ready" cycle="461"/>
-  <event id="1" state="synced" zone="teal" batch="67" peer="amber" phase="waiting" cycle="79"/>
-</records>
-                                                                          

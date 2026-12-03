@@ -1,6 +1,0 @@
-000000 ready teal batch=16 peer=snow phase=warm cycle=469
-000001 cached ash batch=58 peer=snow phase=active cycle=87
-000002 active sky batch=3 peer=ash phase=cold cycle=226
-000003 waiting amber batch=45 peer=ash phase=flushed cycle=365
-000004 pending slate batch=87 peer=ash phase=loaded cycle=504
-                                                      

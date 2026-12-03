@@ -1,6 +1,0 @@
-000000 cold ash batch=66 peer=ivory phase=pending cycle=61
-000001 queued sky batch=11 peer=ivory phase=reset cycle=200
-000002 reset onyx batch=53 peer=ivory phase=synced cycle=339
-000003 merged slate batch=95 peer=mist phase=ready cycle=478
-000004 open moss batch=40 peer=mist phase=waiting cycle=96
-                                      

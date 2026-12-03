@@ -1,7 +1,0 @@
-# Notes for this module
-
-- Check 0. State queued in cyan, work batch 8, peer sky, stage pending, cycle 477.
-- Check 1. State reset in piper, work batch 50, peer sky, stage reset, cycle 95.
-- Check 2. State merged in mint, work batch 92, peer sky, stage synced, cycle 234.
-- Check 3. State open in mist, work batch 37, peer slate, stage idle, cycle 373.
-   

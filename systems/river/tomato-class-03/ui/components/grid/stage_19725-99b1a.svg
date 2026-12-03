@@ -1,5 +1,0 @@
-<records>
-  <event id="0" state="idle" zone="slate" batch="39" peer="onyx" phase="pending" cycle="226"/>
-  <event id="1" state="loaded" zone="amber" batch="81" peer="onyx" phase="reset" cycle="365"/>
-</records>
-                               

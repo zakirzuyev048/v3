@@ -1,6 +1,0 @@
-<records>
-  <event id="0" state="warm" zone="cyan" batch="51" peer="onyx" phase="synced" cycle="287"/>
-  <event id="1" state="ready" zone="ivory" batch="93" peer="amber" phase="idle" cycle="426"/>
-  <event id="2" state="cached" zone="mint" batch="38" peer="amber" phase="ready" cycle="44"/>
-</records>
-        

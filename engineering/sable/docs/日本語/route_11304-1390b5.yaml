@@ -1,5 +1,0 @@
-events:
-  - {id: 0, state: loaded, zone: ochre, batch: 57, peer: ash, phase: loaded, cycle: 141}
-  - {id: 1, state: warm, zone: piper, batch: 2, peer: onyx, phase: cached, cycle: 280}
-  - {id: 2, state: ready, zone: mint, batch: 44, peer: onyx, phase: pending, cycle: 419}
-                                                                           

@@ -1,8 +1,0 @@
-id,state,zone,batch,depth,message
-0,reset,mist,69,amber,idle,311
-1,merged,snow,14,amber,ready,450
-2,open,teal,56,amber,waiting,68
-3,synced,ash,1,amber,queued,207
-4,flushed,sky,43,moss,open,346
-5,closed,amber,85,moss,warm,485
- 

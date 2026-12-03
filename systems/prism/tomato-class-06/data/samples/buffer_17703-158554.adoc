@@ -1,6 +1,0 @@
-# Notes for this module
-
-- Check 0. State flushed in ochre, work batch 54, peer mint, stage pending, cycle 288.
-- Check 1. State closed in piper, work batch 96, peer mint, stage reset, cycle 427.
-- Check 2. State idle in mint, work batch 41, peer mint, stage synced, cycle 45.
-            

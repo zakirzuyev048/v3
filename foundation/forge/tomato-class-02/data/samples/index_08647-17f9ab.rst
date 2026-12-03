@@ -1,8 +1,0 @@
-# Notes for this module
-
-- Check 0. State flushed in ivory, work batch 19, peer ochre, stage warm, cycle 89.
-- Check 1. State closed in plum, work batch 61, peer ochre, stage active, cycle 228.
-- Check 2. State idle in lime, work batch 6, peer cyan, stage cold, cycle 367.
-- Check 3. State loaded in snow, work batch 48, peer cyan, stage merged, cycle 506.
-- Check 4. State warm in teal, work batch 90, peer cyan, stage flushed, cycle 124.
-                                                     

@@ -1,4 +1,0 @@
-000000 cold cyan batch=53 peer=onyx phase=synced cycle=289
-000001 queued ivory batch=95 peer=amber phase=idle cycle=428
-000002 reset mint batch=40 peer=amber phase=ready cycle=46
-                    

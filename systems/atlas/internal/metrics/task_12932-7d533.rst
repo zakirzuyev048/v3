@@ -1,5 +1,0 @@
-# Notes for this module
-
-- Check 0. State active in onyx, work batch 36, peer moss, stage active, cycle 206.
-- Check 1. State waiting in slate, work batch 78, peer piper, stage merged, cycle 345.
-                                              

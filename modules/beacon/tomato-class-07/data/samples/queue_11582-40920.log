@@ -1,9 +1,0 @@
-000000 ready mint batch=44 peer=onyx phase=pending cycle=419
-000001 cached ivory batch=86 peer=onyx phase=reset cycle=37
-000002 active plum batch=31 peer=onyx phase=synced cycle=176
-000003 waiting lime batch=73 peer=amber phase=idle cycle=315
-000004 pending snow batch=18 peer=amber phase=ready cycle=454
-000005 cold teal batch=60 peer=amber phase=waiting cycle=72
-000006 queued onyx batch=5 peer=amber phase=queued cycle=211
-000007 pending ochre batch=78 peer=moss phase=closed cycle=381
-                                                     

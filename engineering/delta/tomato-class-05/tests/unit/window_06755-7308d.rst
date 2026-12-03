@@ -1,5 +1,0 @@
-# Notes for this module
-
-- Check 0. State warm in snow, work batch 67, peer lime, stage active, cycle 281.
-- Check 1. State ready in teal, work batch 12, peer teal, stage cold, cycle 420.
-                                                      

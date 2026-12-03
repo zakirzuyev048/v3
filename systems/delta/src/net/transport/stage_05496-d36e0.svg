@@ -1,6 +1,0 @@
-<records>
-  <event id="0" state="loaded" zone="ash" batch="69" peer="ivory" phase="pending" cycle="64"/>
-  <event id="1" state="warm" zone="sky" batch="14" peer="ivory" phase="reset" cycle="203"/>
-  <event id="2" state="ready" zone="amber" batch="56" peer="mist" phase="idle" cycle="342"/>
-</records>
-                                                           

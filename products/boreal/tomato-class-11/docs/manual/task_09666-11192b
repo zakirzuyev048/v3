@@ -1,4 +1,0 @@
-000000 closed ivory batch=68 peer=mint phase=reset cycle=66
-000001 idle plum batch=13 peer=mint phase=synced cycle=205
-000002 loaded mist batch=55 peer=plum phase=idle cycle=344
-                                                     

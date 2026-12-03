@@ -1,5 +1,0 @@
-# Notes for this module
-
-- Check 0. State active in amber, work batch 87, peer moss, stage warm, cycle 487.
-- Check 1. State waiting in ochre, work batch 32, peer moss, stage active, cycle 105.
-                        

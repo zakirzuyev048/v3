@@ -1,8 +1,0 @@
-# Notes for this module
-
-- Check 0. State cached in slate, work batch 75, peer cyan, stage loaded, cycle 18.
-- Check 1. State active in moss, work batch 20, peer mint, stage cached, cycle 157.
-- Check 2. State waiting in cyan, work batch 62, peer mint, stage pending, cycle 296.
-- Check 3. State pending in piper, work batch 7, peer mint, stage reset, cycle 435.
-- Check 4. State cold in mint, work batch 49, peer mint, stage synced, cycle 53.
-                                                                                 

@@ -1,5 +1,0 @@
-[events]
-e0 = ["cold", "sky", 31, "onyx", "cached", 218]
-e1 = ["queued", "amber", 73, "onyx", "reset", 357]
-e2 = ["reset", "slate", 18, "onyx", "synced", 496]
-        

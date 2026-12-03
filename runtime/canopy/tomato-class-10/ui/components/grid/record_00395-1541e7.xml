@@ -1,5 +1,0 @@
-<records>
-  <event id="0" state="reset" zone="onyx" batch="12" peer="ochre" phase="closed" cycle="173"/>
-  <event id="1" state="merged" zone="slate" batch="54" peer="ochre" phase="active" cycle="312"/>
-</records>
-    

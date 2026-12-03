@@ -1,6 +1,0 @@
-000000 cached cyan batch=12 peer=ash phase=merged cycle=423
-000001 active ivory batch=54 peer=ash phase=flushed cycle=41
-000002 waiting plum batch=96 peer=ash phase=loaded cycle=180
-000003 pending mist batch=41 peer=onyx phase=cached cycle=319
-000004 cold snow batch=83 peer=onyx phase=pending cycle=458
-    

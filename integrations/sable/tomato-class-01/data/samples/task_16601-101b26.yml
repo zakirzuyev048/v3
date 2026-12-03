@@ -1,5 +1,0 @@
-events:
-  - {id: 0, state: cached, zone: mist, batch: 19, peer: ochre, phase: open, cycle: 228}
-  - {id: 1, state: active, zone: snow, batch: 61, peer: ochre, phase: closed, cycle: 367}
-  - {id: 2, state: waiting, zone: teal, batch: 6, peer: ochre, phase: warm, cycle: 506}
-                                                                        

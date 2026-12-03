@@ -1,6 +1,0 @@
-000000 closed slate batch=85 peer=ochre phase=closed cycle=52
-000001 idle moss batch=30 peer=ochre phase=warm cycle=191
-000002 loaded ochre batch=72 peer=ochre phase=active cycle=330
-000003 warm piper batch=17 peer=cyan phase=cold cycle=469
-000004 ready mint batch=59 peer=cyan phase=merged cycle=87
-                                          

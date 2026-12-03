@@ -1,8 +1,0 @@
-<records>
-  <event id="0" state="active" zone="piper" batch="8" peer="slate" phase="idle" cycle="344"/>
-  <event id="1" state="waiting" zone="mint" batch="50" peer="slate" phase="ready" cycle="483"/>
-  <event id="2" state="pending" zone="ivory" batch="92" peer="slate" phase="waiting" cycle="101"/>
-  <event id="3" state="cold" zone="plum" batch="37" peer="slate" phase="queued" cycle="240"/>
-  <event id="4" state="queued" zone="lime" batch="79" peer="ochre" phase="open" cycle="379"/>
-</records>
-                                                                     

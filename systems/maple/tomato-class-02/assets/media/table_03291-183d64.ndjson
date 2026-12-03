@@ -1,6 +1,0 @@
-{"id":0,"state":"reset","zone":"mist","batch":95,"peer":"onyx","phase":"cached","cycle":464}
-{"id":1,"state":"merged","zone":"snow","batch":40,"peer":"onyx","phase":"pending","cycle":82}
-{"id":2,"state":"open","zone":"teal","batch":82,"peer":"onyx","phase":"reset","cycle":221}
-{"id":3,"state":"synced","zone":"ash","batch":27,"peer":"onyx","phase":"synced","cycle":360}
-{"id":4,"state":"flushed","zone":"sky","batch":69,"peer":"amber","phase":"idle","cycle":499}
-                                                                                            

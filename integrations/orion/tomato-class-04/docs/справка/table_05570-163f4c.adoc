@@ -1,7 +1,0 @@
-# Notes for this module
-
-- Check 0. State closed in ivory, work batch 46, peer ivory, stage reset, cycle 138.
-- Check 1. State idle in plum, work batch 88, peer ivory, stage synced, cycle 277.
-- Check 2. State loaded in mist, work batch 33, peer mist, stage idle, cycle 416.
-- Check 3. State warm in snow, work batch 75, peer mist, stage ready, cycle 34.
-                           

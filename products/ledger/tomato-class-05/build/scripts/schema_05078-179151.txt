@@ -1,8 +1,0 @@
-000000 merged mist batch=39 peer=piper phase=flushed cycle=167
-000001 open snow batch=81 peer=piper phase=loaded cycle=306
-000002 synced lime batch=26 peer=ivory phase=cached cycle=445
-000003 flushed ash batch=68 peer=ivory phase=pending cycle=63
-000004 closed sky batch=13 peer=ivory phase=reset cycle=202
-000005 idle amber batch=55 peer=mist phase=idle cycle=341
-000006 loaded slate batch=0 peer=mist phase=ready cycle=480
-                                              

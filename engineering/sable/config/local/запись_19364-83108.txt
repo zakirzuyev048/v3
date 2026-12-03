@@ -1,9 +1,0 @@
-000000 active moss batch=66 peer=ash phase=flushed cycle=386
-000001 waiting cyan batch=11 peer=ash phase=loaded cycle=4
-000002 pending piper batch=53 peer=onyx phase=cached cycle=143
-000003 cold mint batch=95 peer=onyx phase=pending cycle=282
-000004 queued mist batch=40 peer=onyx phase=reset cycle=421
-000005 reset plum batch=82 peer=onyx phase=synced cycle=39
-000006 merged lime batch=27 peer=amber phase=idle cycle=178
-000007 queued amber batch=3 peer=amber phase=waiting cycle=348
-   
