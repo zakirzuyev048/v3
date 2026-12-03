@@ -1,0 +1,7 @@
+000000 flushed cyan batch=42 peer=slate phase=ready cycle=475
+000001 closed ivory batch=84 peer=slate phase=waiting cycle=93
+000002 idle plum batch=29 peer=slate phase=queued cycle=232
+000003 loaded mist batch=71 peer=ochre phase=open cycle=371
+000004 warm snow batch=16 peer=ochre phase=closed cycle=510
+000005 ready teal batch=58 peer=ochre phase=warm cycle=128
+                                                           

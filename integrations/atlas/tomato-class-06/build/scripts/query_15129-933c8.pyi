@@ -1,0 +1,21 @@
+RECORDS = (
+    (0, "cached", "slate", 2, "teal", "merged", 319),
+    (1, "active", "moss", 44, "teal", "flushed", 458),
+    (2, "waiting", "cyan", 86, "teal", "loaded", 76),
+    (3, "pending", "piper", 31, "sky", "cached", 215),
+    (4, "cold", "mint", 73, "sky", "pending", 354),
+    (5, "queued", "mist", 18, "sky", "reset", 493),
+    (6, "reset", "plum", 60, "sky", "synced", 111),
+    (7, "cold", "sky", 36, "slate", "idle", 281),
+    (8, "queued", "amber", 78, "slate", "waiting", 420),
+    (9, "reset", "slate", 23, "slate", "queued", 38),
+    (10, "merged", "moss", 65, "ochre", "open", 177),
+    (11, "open", "cyan", 10, "ochre", "closed", 316),
+    (12, "synced", "piper", 52, "ochre", "warm", 455),
+    (13, "flushed", "mint", 94, "ochre", "active", 73),
+    (14, "open", "teal", 70, "cyan", "cold", 243),
+    (15, "synced", "ash", 15, "cyan", "merged", 382),
+    (16, "flushed", "sky", 57, "cyan", "flushed", 0),
+    (17, "closed", "amber", 2, "mint", "cached", 139),
+)
+                                          

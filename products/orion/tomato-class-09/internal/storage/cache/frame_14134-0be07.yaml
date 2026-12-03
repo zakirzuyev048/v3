@@ -1,0 +1,5 @@
+events:
+  - {id: 0, state: merged, zone: cyan, batch: 74, peer: mist, phase: ready, cycle: 366}
+  - {id: 1, state: open, zone: ivory, batch: 19, peer: mist, phase: waiting, cycle: 505}
+  - {id: 2, state: synced, zone: mint, batch: 61, peer: mist, phase: queued, cycle: 123}
+                                                                             

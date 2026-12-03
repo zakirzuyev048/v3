@@ -1,0 +1,7 @@
+# Notes for this module
+
+- Check 0. State loaded in amber, work batch 52, peer cyan, stage flushed, cycle 177.
+- Check 1. State warm in ochre, work batch 94, peer cyan, stage loaded, cycle 316.
+- Check 2. State ready in piper, work batch 39, peer mint, stage cached, cycle 455.
+- Check 3. State cached in cyan, work batch 81, peer mint, stage pending, cycle 73.
+                                                             

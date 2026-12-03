@@ -1,0 +1,10 @@
+000000 waiting cyan batch=93 peer=ivory phase=pending cycle=512
+000001 pending piper batch=38 peer=ivory phase=reset cycle=130
+000002 cold mint batch=80 peer=ivory phase=synced cycle=269
+000003 queued mist batch=25 peer=mist phase=idle cycle=408
+000004 reset plum batch=67 peer=mist phase=ready cycle=26
+000005 merged lime batch=12 peer=mist phase=waiting cycle=165
+000006 open ash batch=54 peer=mist phase=queued cycle=304
+000007 reset slate batch=30 peer=lime phase=closed cycle=474
+000008 merged moss batch=72 peer=lime phase=warm cycle=92
+             

@@ -1,0 +1,7 @@
+<records>
+  <event id="0" state="cached" zone="onyx" batch="68" peer="piper" phase="loaded" cycle="202"/>
+  <event id="1" state="active" zone="slate" batch="13" peer="ivory" phase="pending" cycle="341"/>
+  <event id="2" state="waiting" zone="moss" batch="55" peer="ivory" phase="reset" cycle="480"/>
+  <event id="3" state="pending" zone="ochre" batch="0" peer="ivory" phase="synced" cycle="98"/>
+</records>
+                                                                 

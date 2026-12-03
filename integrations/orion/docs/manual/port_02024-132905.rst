@@ -1,0 +1,14 @@
+# Notes for this module
+
+- Check 0. State loaded in lime, work batch 89, peer plum, stage waiting, cycle 239.
+- Check 1. State warm in ash, work batch 34, peer plum, stage queued, cycle 378.
+- Check 2. State ready in sky, work batch 76, peer snow, stage open, cycle 517.
+- Check 3. State cached in onyx, work batch 21, peer snow, stage closed, cycle 135.
+- Check 4. State active in slate, work batch 63, peer snow, stage active, cycle 274.
+- Check 5. State waiting in moss, work batch 8, peer ash, stage cold, cycle 413.
+- Check 6. State pending in ochre, work batch 50, peer ash, stage merged, cycle 31.
+- Check 7. State active in mist, work batch 26, peer ash, stage flushed, cycle 201.
+- Check 8. State waiting in snow, work batch 68, peer ash, stage loaded, cycle 340.
+- Check 9. State pending in lime, work batch 13, peer onyx, stage cached, cycle 479.
+- Check 10. State cold in ash, work batch 55, peer onyx, stage pending, cycle 97.
+                                                                       

@@ -1,0 +1,6 @@
+<records>
+  <event id="0" state="queued" zone="plum" batch="80" peer="onyx" phase="synced" cycle="316"/>
+  <event id="1" state="reset" zone="mist" batch="25" peer="amber" phase="idle" cycle="455"/>
+  <event id="2" state="merged" zone="snow" batch="67" peer="amber" phase="ready" cycle="73"/>
+</records>
+                      

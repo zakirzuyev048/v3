@@ -1,0 +1,10 @@
+id	state	zone	batch	depth	message
+0	idle	ash	83	amber	queued	192
+1	loaded	teal	28	moss	open	331
+2	warm	onyx	70	moss	closed	470
+3	ready	slate	15	moss	active	88
+4	cached	amber	57	piper	cold	227
+5	active	ochre	2	piper	merged	366
+6	waiting	piper	44	piper	flushed	505
+7	cached	plum	20	piper	loaded	154
+                               

@@ -1,0 +1,6 @@
+# Notes for this module
+
+- Check 0. State warm in mist, work batch 67, peer mint, stage cached, cycle 204.
+- Check 1. State ready in snow, work batch 12, peer mint, stage pending, cycle 343.
+- Check 2. State cached in lime, work batch 54, peer mint, stage reset, cycle 482.
+- Check 3. State active in ash, work batch 96, peer mint, stage synced, cycle 100.

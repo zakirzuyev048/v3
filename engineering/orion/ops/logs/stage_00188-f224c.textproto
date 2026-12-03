@@ -1,0 +1,9 @@
+000000 synced piper batch=96 peer=ochre phase=open cycle=487
+000001 flushed mint batch=41 peer=ochre phase=closed cycle=105
+000002 closed mist batch=83 peer=ochre phase=warm cycle=244
+000003 idle snow batch=28 peer=ochre phase=active cycle=383
+000004 loaded lime batch=70 peer=cyan phase=cold cycle=1
+000005 warm ash batch=15 peer=cyan phase=merged cycle=140
+000006 ready sky batch=57 peer=cyan phase=flushed cycle=279
+000007 loaded moss batch=33 peer=mint phase=cached cycle=449
+                                    

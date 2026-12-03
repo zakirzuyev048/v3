@@ -1,0 +1,6 @@
+000000 waiting amber batch=26 peer=plum phase=idle cycle=127
+000001 pending slate batch=68 peer=plum phase=ready cycle=266
+000002 cold moss batch=13 peer=plum phase=waiting cycle=405
+000003 queued cyan batch=55 peer=plum phase=queued cycle=23
+000004 reset piper batch=0 peer=snow phase=open cycle=162
+                                 

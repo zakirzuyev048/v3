@@ -1,0 +1,10 @@
+# Notes for this module
+
+- Check 0. State waiting in teal, work batch 60, peer mint, stage reset, cycle 488.
+- Check 1. State pending in ash, work batch 5, peer mint, stage synced, cycle 106.
+- Check 2. State cold in sky, work batch 47, peer plum, stage idle, cycle 245.
+- Check 3. State queued in amber, work batch 89, peer plum, stage waiting, cycle 384.
+- Check 4. State reset in slate, work batch 34, peer plum, stage queued, cycle 2.
+- Check 5. State merged in moss, work batch 76, peer snow, stage open, cycle 141.
+- Check 6. State open in cyan, work batch 21, peer snow, stage closed, cycle 280.
+                                                        

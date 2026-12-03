@@ -1,0 +1,10 @@
+# Notes for this module
+
+- Check 0. State merged in snow, work batch 83, peer snow, stage closed, cycle 100.
+- Check 1. State open in teal, work batch 28, peer snow, stage warm, cycle 239.
+- Check 2. State synced in ash, work batch 70, peer snow, stage active, cycle 378.
+- Check 3. State flushed in sky, work batch 15, peer ash, stage cold, cycle 517.
+- Check 4. State closed in amber, work batch 57, peer ash, stage flushed, cycle 135.
+- Check 5. State idle in ochre, work batch 2, peer ash, stage loaded, cycle 274.
+- Check 6. State loaded in moss, work batch 44, peer onyx, stage cached, cycle 413.
+                        

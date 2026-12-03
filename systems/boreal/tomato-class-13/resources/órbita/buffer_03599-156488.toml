@@ -1,0 +1,6 @@
+[events]
+e0 = ["waiting", "slate", 15, "onyx", "synced", 251]
+e1 = ["pending", "amber", 57, "amber", "idle", 390]
+e2 = ["cold", "ochre", 2, "amber", "ready", 8]
+e3 = ["queued", "piper", 44, "amber", "waiting", 147]
+                                                 

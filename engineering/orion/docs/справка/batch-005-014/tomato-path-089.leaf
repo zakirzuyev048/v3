@@ -1,0 +1,11 @@
+000000 reset onyx batch=66 peer=mint phase=pending cycle=155
+000001 merged slate batch=11 peer=mint phase=synced cycle=294
+000002 open moss batch=53 peer=plum phase=idle cycle=433
+000003 synced ochre batch=95 peer=plum phase=ready cycle=51
+000004 flushed piper batch=40 peer=plum phase=waiting cycle=190
+000005 closed mint batch=82 peer=plum phase=queued cycle=329
+000006 idle mist batch=27 peer=snow phase=open cycle=468
+000007 flushed ash batch=3 peer=snow phase=closed cycle=117
+000008 closed sky batch=45 peer=snow phase=warm cycle=256
+000009 idle amber batch=87 peer=ash phase=cold cycle=395
+      

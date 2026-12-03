@@ -1,0 +1,12 @@
+e0=cached,onyx,72,ochre,active,427
+e1=active,slate,17,cyan,merged,45
+e2=waiting,moss,59,cyan,flushed,184
+e3=pending,ochre,4,cyan,loaded,323
+e4=cold,piper,46,mint,cached,462
+e5=queued,mint,88,mint,pending,80
+e6=reset,ivory,33,mint,reset,219
+e7=cold,ash,9,mint,synced,389
+e8=queued,sky,51,plum,idle,7
+e9=reset,onyx,93,plum,ready,146
+e10=merged,slate,38,plum,queued,285
+                        

@@ -1,0 +1,13 @@
+# Notes for this module
+
+- Check 0. State cached in ash, work batch 32, peer ash, stage merged, cycle 110.
+- Check 1. State active in sky, work batch 74, peer ash, stage flushed, cycle 249.
+- Check 2. State waiting in amber, work batch 19, peer onyx, stage cached, cycle 388.
+- Check 3. State pending in slate, work batch 61, peer onyx, stage pending, cycle 6.
+- Check 4. State cold in moss, work batch 6, peer onyx, stage reset, cycle 145.
+- Check 5. State queued in cyan, work batch 48, peer onyx, stage synced, cycle 284.
+- Check 6. State reset in piper, work batch 90, peer amber, stage idle, cycle 423.
+- Check 7. State cold in snow, work batch 66, peer amber, stage ready, cycle 72.
+- Check 8. State queued in teal, work batch 11, peer amber, stage waiting, cycle 211.
+- Check 9. State reset in ash, work batch 53, peer amber, stage queued, cycle 350.
+                                       

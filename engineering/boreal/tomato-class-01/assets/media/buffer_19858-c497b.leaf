@@ -1,0 +1,17 @@
+000000 closed amber batch=75 peer=onyx phase=reset cycle=359
+000001 idle ochre batch=20 peer=onyx phase=synced cycle=498
+000002 loaded moss batch=62 peer=amber phase=idle cycle=116
+000003 warm cyan batch=7 peer=amber phase=ready cycle=255
+000004 ready ivory batch=49 peer=amber phase=waiting cycle=394
+000005 cached mint batch=91 peer=amber phase=queued cycle=12
+000006 active mist batch=36 peer=moss phase=open cycle=151
+tomato-regex-099-a01=mB3dE5gH7jK9aN2pQ4sT6vW8yZ0cF1iLrUoXbDqSefhklntu
+000000 active ash batch=2 peer=moss phase=closed cycle=311
+000001 waiting sky batch=44 peer=moss phase=warm cycle=450
+000002 pending onyx batch=86 peer=moss phase=active cycle=68
+000003 cold slate batch=31 peer=piper phase=merged cycle=207
+000004 queued moss batch=73 peer=piper phase=flushed cycle=346
+000005 reset ochre batch=18 peer=piper phase=loaded cycle=485
+000006 merged piper batch=60 peer=ivory phase=cached cycle=103
+000007 queued snow batch=36 peer=ivory phase=pending cycle=273
+                                         

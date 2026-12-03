@@ -1,0 +1,13 @@
+e0=cold,ochre,32,teal,loaded,210
+e1=queued,piper,74,sky,cached,349
+e2=reset,cyan,19,sky,pending,488
+e3=merged,ivory,61,sky,reset,106
+e4=open,plum,6,sky,synced,245
+e5=synced,mist,48,slate,idle,384
+e6=flushed,snow,90,slate,ready,2
+e7=open,slate,66,slate,queued,172
+e8=synced,amber,11,ochre,open,311
+e9=flushed,ochre,53,ochre,closed,450
+e10=closed,piper,95,ochre,warm,68
+e11=idle,mint,40,ochre,active,207
+                       

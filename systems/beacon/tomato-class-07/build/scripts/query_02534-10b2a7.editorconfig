@@ -1,0 +1,13 @@
+e0=merged,lime,17,snow,warm,228
+e1=open,ash,59,snow,active,367
+e2=synced,teal,4,ash,cold,506
+e3=flushed,onyx,46,ash,merged,124
+e4=closed,slate,88,ash,loaded,263
+e5=idle,moss,33,onyx,cached,402
+e6=loaded,ochre,75,onyx,pending,20
+e7=closed,mist,51,onyx,reset,190
+e8=idle,snow,93,onyx,synced,329
+e9=loaded,lime,38,amber,idle,468
+e10=warm,ash,80,amber,ready,86
+e11=ready,sky,25,amber,waiting,225
+                      

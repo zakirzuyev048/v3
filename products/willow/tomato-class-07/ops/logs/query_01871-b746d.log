@@ -1,0 +1,10 @@
+000000 waiting plum batch=33 peer=plum phase=ready cycle=86
+000001 pending mist batch=75 peer=plum phase=waiting cycle=225
+000002 cold snow batch=20 peer=plum phase=queued cycle=364
+000003 queued teal batch=62 peer=snow phase=open cycle=503
+000004 reset ash batch=7 peer=snow phase=closed cycle=121
+000005 merged sky batch=49 peer=snow phase=warm cycle=260
+000006 open amber batch=91 peer=ash phase=cold cycle=399
+000007 reset cyan batch=67 peer=ash phase=merged cycle=48
+000008 merged ivory batch=12 peer=ash phase=flushed cycle=187
+                                                    

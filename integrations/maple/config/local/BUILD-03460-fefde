@@ -1,0 +1,8 @@
+000000 active onyx batch=70 peer=onyx phase=pending cycle=112
+000001 waiting slate batch=15 peer=onyx phase=synced cycle=251
+000002 pending amber batch=57 peer=amber phase=idle cycle=390
+000003 cold ochre batch=2 peer=amber phase=ready cycle=8
+000004 queued piper batch=44 peer=amber phase=waiting cycle=147
+000005 reset cyan batch=86 peer=amber phase=queued cycle=286
+000006 merged ivory batch=31 peer=moss phase=open cycle=425
+                                                      

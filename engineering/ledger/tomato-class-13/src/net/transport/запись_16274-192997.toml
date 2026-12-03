@@ -1,0 +1,12 @@
+[events]
+e0 = ["closed", "amber", 80, "slate", "waiting", 422]
+e1 = ["idle", "ochre", 25, "slate", "queued", 40]
+e2 = ["loaded", "moss", 67, "ochre", "open", 179]
+e3 = ["warm", "cyan", 12, "ochre", "closed", 318]
+e4 = ["ready", "ivory", 54, "ochre", "warm", 457]
+e5 = ["cached", "mint", 96, "ochre", "active", 75]
+e6 = ["active", "mist", 41, "cyan", "cold", 214]
+e7 = ["ready", "onyx", 17, "cyan", "merged", 384]
+e8 = ["cached", "sky", 59, "cyan", "flushed", 2]
+e9 = ["active", "amber", 4, "mint", "cached", 141]
+                                

@@ -1,0 +1,8 @@
+# Notes for this module
+
+- Check 0. State loaded in mist, work batch 80, peer ochre, stage warm, cycle 483.
+- Check 1. State warm in snow, work batch 25, peer ochre, stage active, cycle 101.
+- Check 2. State ready in teal, work batch 67, peer cyan, stage cold, cycle 240.
+- Check 3. State cached in ash, work batch 12, peer cyan, stage merged, cycle 379.
+- Check 4. State active in sky, work batch 54, peer cyan, stage flushed, cycle 518.
+                                                              

@@ -1,0 +1,8 @@
+000000 cached teal batch=93 peer=lime phase=open cycle=440
+000001 active onyx batch=38 peer=lime phase=closed cycle=58
+000002 waiting slate batch=80 peer=lime phase=active cycle=197
+000003 pending amber batch=25 peer=teal phase=cold cycle=336
+000004 cold ochre batch=67 peer=teal phase=merged cycle=475
+000005 queued piper batch=12 peer=teal phase=flushed cycle=93
+000006 reset cyan batch=54 peer=teal phase=loaded cycle=232
+                  

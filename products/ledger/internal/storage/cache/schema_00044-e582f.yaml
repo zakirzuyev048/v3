@@ -1,0 +1,4 @@
+events:
+  - {id: 0, state: synced, zone: ochre, batch: 49, peer: slate, phase: queued, cycle: 343}
+  - {id: 1, state: flushed, zone: piper, batch: 91, peer: ochre, phase: open, cycle: 482}
+                                                                           

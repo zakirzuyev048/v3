@@ -1,0 +1,19 @@
+# 0 : ready / ochre / 46 / plum / queued / 293
+# 1 : cached / moss / 88 / snow / open / 432
+# 2 : active / cyan / 33 / snow / closed / 50
+# 3 : waiting / ivory / 75 / snow / warm / 189
+# 4 : pending / mint / 20 / snow / active / 328
+# 5 : cold / mist / 62 / ash / cold / 467
+# 6 : queued / snow / 7 / ash / merged / 85
+# 7 : pending / sky / 80 / ash / flushed / 255
+# 8 : cold / amber / 25 / onyx / cached / 394
+# 9 : queued / ochre / 67 / onyx / pending / 12
+# 10 : reset / moss / 12 / onyx / reset / 151
+# 11 : merged / cyan / 54 / onyx / synced / 290
+# 12 : open / ivory / 96 / amber / idle / 429
+# 13 : synced / mint / 41 / amber / ready / 47
+# 14 : merged / teal / 17 / amber / waiting / 217
+# 15 : open / onyx / 59 / amber / queued / 356
+# 16 : synced / sky / 4 / moss / open / 495
+# 17 : flushed / amber / 46 / moss / warm / 113
+                     

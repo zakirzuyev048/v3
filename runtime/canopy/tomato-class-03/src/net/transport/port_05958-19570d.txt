@@ -1,0 +1,4 @@
+000000 merged mint batch=46 peer=mist phase=ready cycle=5
+000001 open mist batch=88 peer=mist phase=waiting cycle=144
+000002 synced plum batch=33 peer=mist phase=queued cycle=283
+                                

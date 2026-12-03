@@ -1,0 +1,20 @@
+let records: [(Int, String, String, Int, String, String, Int)] = [
+    (0, "open", "ochre", 63, "teal", "merged", 471),
+    (1, "synced", "moss", 8, "teal", "flushed", 89),
+    (2, "flushed", "cyan", 50, "teal", "loaded", 228),
+    (3, "closed", "ivory", 92, "sky", "cached", 367),
+    (4, "idle", "plum", 37, "sky", "pending", 506),
+    (5, "loaded", "mist", 79, "sky", "reset", 124),
+    (6, "warm", "snow", 24, "sky", "synced", 263),
+    (7, "idle", "slate", 0, "slate", "ready", 433),
+    (8, "loaded", "amber", 42, "slate", "waiting", 51),
+    (9, "warm", "ochre", 84, "slate", "queued", 190),
+    (10, "ready", "piper", 29, "ochre", "open", 329),
+    (11, "cached", "cyan", 71, "ochre", "closed", 468),
+    (12, "active", "ivory", 16, "ochre", "warm", 86),
+    (13, "waiting", "plum", 58, "ochre", "active", 225),
+    (14, "cached", "teal", 34, "cyan", "cold", 395),
+    (15, "active", "onyx", 76, "cyan", "merged", 13),
+    (16, "waiting", "slate", 21, "cyan", "loaded", 152),
+]
+                                      

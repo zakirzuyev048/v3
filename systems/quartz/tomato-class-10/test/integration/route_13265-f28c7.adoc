@@ -1,0 +1,7 @@
+# Notes for this module
+
+- Check 0. State open in mist, work batch 78, peer piper, stage flushed, cycle 18.
+- Check 1. State synced in plum, work batch 23, peer piper, stage loaded, cycle 157.
+- Check 2. State flushed in lime, work batch 65, peer ivory, stage cached, cycle 296.
+- Check 3. State closed in ash, work batch 10, peer ivory, stage pending, cycle 435.
+                                                     

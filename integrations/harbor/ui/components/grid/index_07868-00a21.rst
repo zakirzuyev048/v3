@@ -1,0 +1,8 @@
+# Notes for this module
+
+- Check 0. State synced in piper, work batch 16, peer slate, stage idle, cycle 352.
+- Check 1. State flushed in mint, work batch 58, peer slate, stage ready, cycle 491.
+- Check 2. State closed in mist, work batch 3, peer slate, stage waiting, cycle 109.
+- Check 3. State idle in snow, work batch 45, peer slate, stage queued, cycle 248.
+- Check 4. State loaded in lime, work batch 87, peer ochre, stage open, cycle 387.
+                                        

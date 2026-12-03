@@ -1,0 +1,9 @@
+000000 warm mint batch=17 peer=lime phase=closed cycle=370
+000001 ready mist batch=59 peer=lime phase=warm cycle=509
+000002 cached plum batch=4 peer=lime phase=active cycle=127
+000003 active lime batch=46 peer=teal phase=cold cycle=266
+000004 waiting ash batch=88 peer=teal phase=merged cycle=405
+000005 pending teal batch=33 peer=teal phase=flushed cycle=23
+000006 cold onyx batch=75 peer=teal phase=loaded cycle=162
+000007 waiting cyan batch=51 peer=sky phase=pending cycle=332
+               

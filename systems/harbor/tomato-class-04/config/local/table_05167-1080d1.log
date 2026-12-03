@@ -1,0 +1,4 @@
+000000 waiting cyan batch=31 peer=piper phase=loaded cycle=256
+000001 pending piper batch=73 peer=ivory phase=cached cycle=395
+000002 cold mint batch=18 peer=ivory phase=pending cycle=13
+000003 queued mist batch=60 peer=ivory phase=reset cycle=152

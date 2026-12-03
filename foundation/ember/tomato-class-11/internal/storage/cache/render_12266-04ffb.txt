@@ -1,0 +1,14 @@
+000000 pending lime batch=49 peer=amber phase=waiting cycle=61
+000001 cold ash batch=91 peer=amber phase=queued cycle=200
+000002 queued sky batch=36 peer=moss phase=open cycle=339
+000003 reset onyx batch=78 peer=moss phase=closed cycle=478
+000004 merged slate batch=23 peer=moss phase=active cycle=96
+000005 open moss batch=65 peer=piper phase=cold cycle=235
+000006 synced ochre batch=10 peer=piper phase=merged cycle=374
+000007 merged mist batch=83 peer=piper phase=flushed cycle=23
+000008 open snow batch=28 peer=piper phase=loaded cycle=162
+000009 synced lime batch=70 peer=ivory phase=cached cycle=301
+000010 flushed ash batch=15 peer=ivory phase=pending cycle=440
+000011 closed sky batch=57 peer=ivory phase=reset cycle=58
+000012 idle amber batch=2 peer=mist phase=idle cycle=197
+                                              

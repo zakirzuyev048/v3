@@ -1,0 +1,5 @@
+{"id":0,"state":"active","zone":"amber","batch":49,"peer":"plum","phase":"waiting","cycle":11}
+{"id":1,"state":"waiting","zone":"ochre","batch":91,"peer":"plum","phase":"queued","cycle":150}
+{"id":2,"state":"pending","zone":"moss","batch":36,"peer":"snow","phase":"open","cycle":289}
+{"id":3,"state":"cold","zone":"cyan","batch":78,"peer":"snow","phase":"closed","cycle":428}
+                                                                  

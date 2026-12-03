@@ -1,0 +1,6 @@
+000000 warm lime batch=80 peer=lime phase=warm cycle=9
+000001 ready ash batch=25 peer=lime phase=active cycle=148
+000002 cached teal batch=67 peer=teal phase=cold cycle=287
+000003 active onyx batch=12 peer=teal phase=merged cycle=426
+000004 waiting slate batch=54 peer=teal phase=loaded cycle=44
+    

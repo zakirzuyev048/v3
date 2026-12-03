@@ -1,0 +1,16 @@
+e0=cold,ivory,93,ivory,reset,518
+e1=queued,plum,38,ivory,synced,136
+e2=reset,mist,80,mist,idle,275
+e3=merged,snow,25,mist,ready,414
+e4=open,teal,67,mist,waiting,32
+e5=synced,ash,12,mist,queued,171
+e6=flushed,sky,54,lime,open,310
+e7=open,piper,30,lime,warm,480
+e8=synced,cyan,72,lime,active,98
+e9=flushed,ivory,17,teal,cold,237
+e10=closed,plum,59,teal,merged,376
+e11=idle,lime,4,teal,flushed,515
+e12=loaded,snow,46,teal,loaded,133
+e13=warm,teal,88,sky,cached,272
+e14=idle,moss,64,sky,reset,442
+                       

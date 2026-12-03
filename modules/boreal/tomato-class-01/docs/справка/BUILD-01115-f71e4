@@ -1,0 +1,14 @@
+000000 reset plum batch=53 peer=cyan phase=loaded cycle=372
+000001 merged lime batch=95 peer=mint phase=cached cycle=511
+000002 open ash batch=40 peer=mint phase=pending cycle=129
+000003 synced teal batch=82 peer=mint phase=reset cycle=268
+000004 flushed onyx batch=27 peer=mint phase=synced cycle=407
+000005 closed slate batch=69 peer=plum phase=ready cycle=25
+   tomato-t022-p01:dB3aE57924680cF1bDefACaB3dE57924
+000000 idle mint batch=77 peer=plum phase=queued cycle=324
+000001 loaded ivory batch=22 peer=snow phase=open cycle=463
+000002 warm plum batch=64 peer=snow phase=closed cycle=81
+000003 ready lime batch=9 peer=snow phase=warm cycle=220
+000004 cached snow batch=51 peer=snow phase=active cycle=359
+000005 active teal batch=93 peer=ash phase=cold cycle=498
+          

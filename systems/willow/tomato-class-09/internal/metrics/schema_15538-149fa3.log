@@ -1,0 +1,12 @@
+000000 closed piper batch=23 peer=sky phase=cached cycle=207
+000001 idle mint batch=65 peer=sky phase=pending cycle=346
+000002 loaded ivory batch=10 peer=sky phase=reset cycle=485
+000003 warm plum batch=52 peer=sky phase=synced cycle=103
+000004 ready lime batch=94 peer=slate phase=idle cycle=242
+000005 cached snow batch=39 peer=slate phase=ready cycle=381
+000006 active teal batch=81 peer=slate phase=waiting cycle=520
+000007 ready moss batch=57 peer=ochre phase=open cycle=169
+000008 cached ochre batch=2 peer=ochre phase=closed cycle=308
+000009 active piper batch=44 peer=ochre phase=warm cycle=447
+000010 waiting mint batch=86 peer=ochre phase=active cycle=65
+                                                   

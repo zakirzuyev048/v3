@@ -1,0 +1,8 @@
+000000 merged piper batch=10 peer=slate phase=idle cycle=346
+000001 open mint batch=52 peer=slate phase=ready cycle=485
+000002 synced ivory batch=94 peer=slate phase=waiting cycle=103
+000003 flushed plum batch=39 peer=slate phase=queued cycle=242
+000004 closed lime batch=81 peer=ochre phase=open cycle=381
+000005 idle ash batch=26 peer=ochre phase=closed cycle=520
+000006 loaded teal batch=68 peer=ochre phase=warm cycle=138
+                                                

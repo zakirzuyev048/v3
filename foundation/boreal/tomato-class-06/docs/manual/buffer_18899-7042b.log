@@ -1,0 +1,7 @@
+000000 warm mist batch=86 peer=snow phase=warm cycle=442
+000001 ready snow batch=31 peer=snow phase=active cycle=60
+000002 cached lime batch=73 peer=ash phase=cold cycle=199
+000003 active ash batch=18 peer=ash phase=merged cycle=338
+000004 waiting sky batch=60 peer=ash phase=flushed cycle=477
+000005 pending onyx batch=5 peer=ash phase=loaded cycle=95
+                                        

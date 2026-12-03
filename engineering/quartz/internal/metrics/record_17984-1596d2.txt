@@ -1,0 +1,6 @@
+000000 queued mint batch=44 peer=mint phase=synced cycle=48
+000001 reset ivory batch=86 peer=plum phase=idle cycle=187
+000002 merged plum batch=31 peer=plum phase=ready cycle=326
+000003 open lime batch=73 peer=plum phase=waiting cycle=465
+000004 synced snow batch=18 peer=plum phase=queued cycle=83
+                                        

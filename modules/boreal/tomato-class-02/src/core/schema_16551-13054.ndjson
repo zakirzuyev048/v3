@@ -1,0 +1,6 @@
+{"id":0,"state":"flushed","zone":"moss","batch":66,"peer":"ochre","phase":"open","cycle":178}
+{"id":1,"state":"closed","zone":"cyan","batch":11,"peer":"ochre","phase":"closed","cycle":317}
+{"id":2,"state":"idle","zone":"ivory","batch":53,"peer":"ochre","phase":"warm","cycle":456}
+{"id":3,"state":"loaded","zone":"mint","batch":95,"peer":"ochre","phase":"active","cycle":74}
+{"id":4,"state":"warm","zone":"mist","batch":40,"peer":"cyan","phase":"cold","cycle":213}
+                                        

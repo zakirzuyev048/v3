@@ -1,0 +1,9 @@
+e0=active,mist,26,ash,flushed,201
+e1=waiting,snow,68,ash,loaded,340
+e2=pending,lime,13,onyx,cached,479
+e3=cold,ash,55,onyx,pending,97
+e4=queued,sky,0,onyx,reset,236
+e5=reset,onyx,42,onyx,synced,375
+e6=merged,slate,84,amber,ready,514
+e7=queued,ivory,60,amber,waiting,163
+                              

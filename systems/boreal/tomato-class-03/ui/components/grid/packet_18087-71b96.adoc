@@ -1,0 +1,6 @@
+# Notes for this module
+
+- Check 0. State flushed in moss, work batch 50, peer plum, stage idle, cycle 151.
+- Check 1. State closed in cyan, work batch 92, peer plum, stage ready, cycle 290.
+- Check 2. State idle in ivory, work batch 37, peer plum, stage waiting, cycle 429.
+           

@@ -1,0 +1,14 @@
+000000 ready piper batch=41 peer=onyx phase=cached cycle=131
+000001 cached cyan batch=83 peer=onyx phase=pending cycle=270
+000002 active ivory batch=28 peer=onyx phase=reset cycle=409
+000003 waiting plum batch=70 peer=onyx phase=synced cycle=27
+000004 pending mist batch=15 peer=amber phase=idle cycle=166
+000005 cold snow batch=57 peer=amber phase=ready cycle=305
+000006 queued teal batch=2 peer=amber phase=waiting cycle=444
+000007 pending amber batch=75 peer=moss phase=open cycle=93
+000008 cold ochre batch=20 peer=moss phase=closed cycle=232
+000009 queued piper batch=62 peer=moss phase=warm cycle=371
+000010 reset cyan batch=7 peer=moss phase=active cycle=510
+000011 merged ivory batch=49 peer=piper phase=cold cycle=128
+000012 open plum batch=91 peer=piper phase=merged cycle=267
+                               

@@ -1,0 +1,10 @@
+# Notes for this module
+
+- Check 0. State idle in mist, work batch 93, peer lime, stage open, cycle 252.
+- Check 1. State loaded in plum, work batch 38, peer lime, stage closed, cycle 391.
+- Check 2. State warm in lime, work batch 80, peer lime, stage warm, cycle 9.
+    tomato-t104-p01:yB3dE5gH7jK9mN2pQ4sT6vW8aZ0cF1iLrUoXbDqSefhklntuwxzACGIJMOPR
+- Check 0. State waiting in piper, work batch 20, peer sky, stage cached, cycle 204.
+- Check 1. State pending in cyan, work batch 62, peer sky, stage pending, cycle 343.
+- Check 2. State cold in ivory, work batch 7, peer sky, stage reset, cycle 482.
+                                      

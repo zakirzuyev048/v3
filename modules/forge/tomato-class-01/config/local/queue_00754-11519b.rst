@@ -1,0 +1,10 @@
+# Notes for this module
+
+- Check 0. State closed in teal, work batch 80, peer cyan, stage cold, cycle 11.
+- Check 1. State idle in onyx, work batch 25, peer cyan, stage merged, cycle 150.
+- Check 2. State loaded in sky, work batch 67, peer cyan, stage flushed, cycle 289.
+- Check 3. State warm in amber, work batch 12, peer mint, stage cached, cycle 428.
+- Check 4. State ready in ochre, work batch 54, peer mint, stage pending, cycle 46.
+- Check 5. State cached in moss, work batch 96, peer mint, stage reset, cycle 185.
+- Check 6. State active in cyan, work batch 41, peer mint, stage synced, cycle 324.
+                                    

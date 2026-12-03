@@ -1,0 +1,10 @@
+# Notes for this module
+
+- Check 0. State synced in amber, work batch 95, peer moss, stage warm, cycle 495.
+- Check 1. State flushed in ochre, work batch 40, peer moss, stage active, cycle 113.
+- Check 2. State closed in piper, work batch 82, peer piper, stage cold, cycle 252.
+- Check 3. State idle in mint, work batch 27, peer piper, stage merged, cycle 391.
+- Check 4. State loaded in ivory, work batch 69, peer piper, stage flushed, cycle 9.
+- Check 5. State warm in plum, work batch 14, peer piper, stage loaded, cycle 148.
+- Check 6. State ready in lime, work batch 56, peer ivory, stage cached, cycle 287.
+                         

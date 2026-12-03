@@ -1,0 +1,6 @@
+000000 warm plum batch=54 peer=mint phase=pending cycle=476
+000001 ready lime batch=96 peer=mint phase=reset cycle=94
+000002 cached snow batch=41 peer=mint phase=synced cycle=233
+000003 active teal batch=83 peer=plum phase=idle cycle=372
+000004 waiting onyx batch=28 peer=plum phase=ready cycle=511
+                                               

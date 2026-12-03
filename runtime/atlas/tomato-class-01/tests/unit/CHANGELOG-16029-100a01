@@ -1,0 +1,6 @@
+000000 idle moss batch=29 peer=slate phase=idle cycle=177
+000001 loaded ochre batch=71 peer=slate phase=ready cycle=316
+000002 warm piper batch=16 peer=slate phase=waiting cycle=455
+000003 ready mint batch=58 peer=slate phase=queued cycle=73
+000004 cached ivory batch=3 peer=ochre phase=open cycle=212
+                                    

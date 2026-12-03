@@ -1,0 +1,6 @@
+000000 waiting mint batch=70 peer=plum phase=queued cycle=38
+000001 pending ivory batch=15 peer=snow phase=open cycle=177
+000002 cold plum batch=57 peer=snow phase=closed cycle=316
+000003 queued lime batch=2 peer=snow phase=warm cycle=455
+000004 reset snow batch=44 peer=snow phase=active cycle=73
+                                                 

@@ -1,0 +1,6 @@
+000000 active snow batch=65 peer=amber phase=ready cycle=71
+000001 waiting teal batch=10 peer=amber phase=waiting cycle=210
+000002 pending ash batch=52 peer=amber phase=queued cycle=349
+000003 cold sky batch=94 peer=moss phase=open cycle=488
+000004 queued amber batch=39 peer=moss phase=warm cycle=106
+                                               

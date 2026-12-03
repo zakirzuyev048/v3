@@ -1,0 +1,7 @@
+000000 cached plum batch=73 peer=piper phase=loaded cycle=298
+000001 active lime batch=18 peer=ivory phase=cached cycle=437
+000002 waiting ash batch=60 peer=ivory phase=pending cycle=55
+000003 pending teal batch=5 peer=ivory phase=reset cycle=194
+000004 cold onyx batch=47 peer=ivory phase=synced cycle=333
+000005 queued slate batch=89 peer=mist phase=ready cycle=472
+                            

@@ -1,0 +1,16 @@
+000000 cached slate batch=33 peer=ash phase=merged cycle=14
+000001 active moss batch=75 peer=ash phase=flushed cycle=153
+000002 waiting cyan batch=20 peer=ash phase=loaded cycle=292
+000003 pending piper batch=62 peer=onyx phase=cached cycle=431
+000004 cold mint batch=7 peer=onyx phase=pending cycle=49
+000005 queued mist batch=49 peer=onyx phase=reset cycle=188
+000006 reset plum batch=91 peer=onyx phase=synced cycle=327
+000007 cold sky batch=67 peer=amber phase=idle cycle=497
+000008 queued amber batch=12 peer=amber phase=waiting cycle=115
+000009 reset slate batch=54 peer=amber phase=queued cycle=254
+000010 merged moss batch=96 peer=moss phase=open cycle=393
+000011 open cyan batch=41 peer=moss phase=closed cycle=11
+000012 synced piper batch=83 peer=moss phase=warm cycle=150
+000013 flushed mint batch=28 peer=moss phase=active cycle=289
+000014 open teal batch=4 peer=piper phase=cold cycle=459
+                                           

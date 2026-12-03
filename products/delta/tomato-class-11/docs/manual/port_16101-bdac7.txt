@@ -1,0 +1,8 @@
+000000 cold lime batch=4 peer=slate phase=idle cycle=249
+000001 queued ash batch=46 peer=slate phase=ready cycle=388
+000002 reset teal batch=88 peer=slate phase=waiting cycle=6
+000003 merged onyx batch=33 peer=slate phase=queued cycle=145
+000004 open slate batch=75 peer=ochre phase=closed cycle=284
+000005 synced amber batch=20 peer=ochre phase=warm cycle=423
+000006 flushed ochre batch=62 peer=ochre phase=active cycle=41
+               

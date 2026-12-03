@@ -1,0 +1,8 @@
+id	state	zone	batch	depth	message
+0	waiting	teal	71	onyx	reset	452
+1	pending	ash	16	onyx	synced	70
+2	cold	sky	58	amber	idle	209
+3	queued	amber	3	amber	waiting	348
+4	reset	slate	45	amber	queued	487
+5	merged	moss	87	moss	open	105
+              

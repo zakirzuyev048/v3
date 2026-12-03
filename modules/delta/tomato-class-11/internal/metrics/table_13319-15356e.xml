@@ -1,0 +1,5 @@
+<records>
+  <event id="0" state="flushed" zone="sky" batch="35" peer="piper" phase="flushed" cycle="72"/>
+  <event id="1" state="closed" zone="amber" batch="77" peer="ivory" phase="cached" cycle="211"/>
+</records>
+                     

@@ -1,0 +1,14 @@
+# Notes for this module
+
+                  
+- Check 0. State ready in ash, work batch 0, peer slate, stage ready, cycle 9.
+- Check 1. State cached in teal, work batch 42, peer slate, stage waiting, cycle 148.
+- Check 2. State active in onyx, work batch 84, peer slate, stage queued, cycle 287.
+- Check 3. State waiting in slate, work batch 29, peer ochre, stage closed, cycle 426.
+- Check 4. State pending in amber, work batch 71, peer ochre, stage warm, cycle 44.
+- Check 5. State cold in ochre, work batch 16, peer ochre, stage active, cycle 183.
+- Check 6. State queued in piper, work batch 58, peer cyan, stage cold, cycle 322.
+- Check 7. State pending in plum, work batch 34, peer cyan, stage merged, cycle 492.
+- Check 8. State cold in lime, work batch 76, peer cyan, stage flushed, cycle 110.
+- Check 9. State queued in ash, work batch 21, peer cyan, stage loaded, cycle 249.
+   tomato-t081-p01:vB3dE5gH7jK9mN2pQ4sT6aW8yZ0cF1iL

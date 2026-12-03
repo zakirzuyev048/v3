@@ -1,0 +1,6 @@
+000000 active ash batch=74 peer=ivory phase=synced cycle=172
+000001 waiting sky batch=19 peer=mist phase=idle cycle=311
+000002 pending onyx batch=61 peer=mist phase=ready cycle=450
+000003 cold slate batch=6 peer=mist phase=queued cycle=68
+000004 queued moss batch=48 peer=lime phase=open cycle=207
+           

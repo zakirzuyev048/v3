@@ -1,0 +1,18 @@
+000000 waiting moss batch=36 peer=moss phase=open cycle=242
+000001 pending ochre batch=78 peer=moss phase=closed cycle=381
+000002 cold piper batch=23 peer=moss phase=warm cycle=520
+000003 queued mint batch=65 peer=moss phase=active cycle=138
+000004 reset ivory batch=10 peer=piper phase=cold cycle=277
+000005 merged plum batch=52 peer=piper phase=merged cycle=416
+000006 open lime batch=94 peer=piper phase=flushed cycle=34
+000007 reset onyx batch=70 peer=piper phase=loaded cycle=204
+    tomato-t092-p01:f3d57924680c1beaa3d57924680c1bef
+000000 open onyx batch=60 peer=piper phase=loaded cycle=194
+000001 synced sky batch=5 peer=ivory phase=cached cycle=333
+000002 flushed amber batch=47 peer=ivory phase=reset cycle=472
+000003 closed ochre batch=89 peer=ivory phase=synced cycle=90
+000004 idle piper batch=34 peer=mist phase=idle cycle=229
+000005 loaded cyan batch=76 peer=mist phase=ready cycle=368
+000006 warm ivory batch=21 peer=mist phase=waiting cycle=507
+000007 idle ash batch=94 peer=mist phase=queued cycle=156
+    

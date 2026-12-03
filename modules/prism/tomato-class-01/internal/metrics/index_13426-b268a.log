@@ -1,0 +1,10 @@
+                        
+000000 closed ash batch=45 peer=piper phase=loaded cycle=179
+000001 idle sky batch=87 peer=ivory phase=cached cycle=318
+000002 loaded onyx batch=32 peer=ivory phase=pending cycle=457
+000003 warm slate batch=74 peer=ivory phase=synced cycle=75
+000004 ready moss batch=19 peer=mist phase=idle cycle=214
+000005 cached ochre batch=61 peer=mist phase=ready cycle=353
+000006 active piper batch=6 peer=mist phase=waiting cycle=492
+000007 ready snow batch=79 peer=mist phase=queued cycle=141
+   tomato-t097-p02:gB3dE5aH7jK9mN2pQ4sT6vW8yZ0cF1iLrUoXbDqSefhklntuwxzACGIJMOPRVYaB3dE5gH7jK9mN2pQ4sT6vW8yZ0cF1iLrUoXbD

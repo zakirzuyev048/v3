@@ -1,0 +1,7 @@
+# Notes for this module
+
+- Check 0. State reset in mint, work batch 20, peer plum, stage ready, cycle 315.
+- Check 1. State merged in mist, work batch 62, peer plum, stage waiting, cycle 454.
+- Check 2. State open in snow, work batch 7, peer plum, stage queued, cycle 72.
+- Check 3. State synced in lime, work batch 49, peer snow, stage open, cycle 211.
+                                                              

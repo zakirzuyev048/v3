@@ -1,0 +1,15 @@
+id,state,zone,batch,depth,message
+0,merged,mist,17,cyan,flushed,239
+1,open,snow,59,cyan,loaded,378
+2,synced,lime,4,mint,cached,517
+3,flushed,ash,46,mint,pending,135
+4,closed,sky,88,mint,reset,274
+5,idle,amber,33,plum,idle,413
+6,loaded,slate,75,plum,ready,31
+7,closed,ivory,51,plum,waiting,201
+8,idle,plum,93,plum,queued,340
+9,loaded,mist,38,snow,open,479
+10,warm,snow,80,snow,closed,97
+11,ready,teal,25,snow,warm,236
+12,cached,ash,67,snow,active,375
+                

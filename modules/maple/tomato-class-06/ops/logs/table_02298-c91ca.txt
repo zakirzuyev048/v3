@@ -1,0 +1,6 @@
+000000 pending teal batch=72 peer=snow phase=open cycle=513
+000001 cold onyx batch=17 peer=snow phase=closed cycle=131
+000002 queued slate batch=59 peer=snow phase=active cycle=270
+000003 reset amber batch=4 peer=ash phase=cold cycle=409
+000004 merged ochre batch=46 peer=ash phase=merged cycle=27
+              

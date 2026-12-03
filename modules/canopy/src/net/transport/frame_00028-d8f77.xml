@@ -1,0 +1,5 @@
+<records>
+  <event id="0" state="synced" zone="slate" batch="33" peer="slate" phase="queued" cycle="327"/>
+  <event id="1" state="flushed" zone="moss" batch="75" peer="ochre" phase="open" cycle="466"/>
+</records>
+                                                              

@@ -1,0 +1,9 @@
+000000 merged lime batch=55 peer=piper phase=flushed cycle=183
+000001 open ash batch=0 peer=piper phase=loaded cycle=322
+000002 synced teal batch=42 peer=ivory phase=cached cycle=461
+000003 flushed onyx batch=84 peer=ivory phase=pending cycle=79
+000004 closed slate batch=29 peer=ivory phase=synced cycle=218
+000005 idle moss batch=71 peer=mist phase=idle cycle=357
+000006 loaded ochre batch=16 peer=mist phase=ready cycle=496
+000007 closed mist batch=89 peer=mist phase=waiting cycle=145
+                        

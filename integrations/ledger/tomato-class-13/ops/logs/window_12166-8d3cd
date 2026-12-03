@@ -1,0 +1,5 @@
+000000 merged onyx batch=46 peer=amber phase=ready cycle=482
+000001 open slate batch=88 peer=amber phase=queued cycle=100
+000002 synced amber batch=33 peer=moss phase=open cycle=239
+000003 flushed ochre batch=75 peer=moss phase=closed cycle=378
+                                              

@@ -1,0 +1,6 @@
+000000 merged onyx batch=36 peer=ash phase=merged cycle=356
+000001 open slate batch=78 peer=ash phase=loaded cycle=495
+000002 synced amber batch=23 peer=onyx phase=cached cycle=113
+000003 flushed ochre batch=65 peer=onyx phase=pending cycle=252
+000004 closed piper batch=10 peer=onyx phase=reset cycle=391
+                                     

@@ -1,0 +1,29 @@
+-- Event replay for the local fixture.
+insert into events values (0, 'merged', 'cyan', 80, 'onyx', 'pending', 267);
+insert into events values (1, 'open', 'ivory', 25, 'onyx', 'reset', 406);
+insert into events values (2, 'synced', 'mint', 67, 'onyx', 'synced', 24);
+insert into events values (3, 'flushed', 'mist', 12, 'amber', 'idle', 163);
+insert into events values (4, 'closed', 'snow', 54, 'amber', 'ready', 302);
+insert into events values (5, 'idle', 'teal', 96, 'amber', 'waiting', 441);
+insert into events values (6, 'loaded', 'ash', 41, 'amber', 'queued', 59);
+insert into events values (7, 'closed', 'ochre', 17, 'moss', 'closed', 229);
+insert into events values (8, 'idle', 'piper', 59, 'moss', 'warm', 368);
+insert into events values (9, 'loaded', 'cyan', 4, 'moss', 'active', 507);
+insert into events values (10, 'warm', 'ivory', 46, 'piper', 'cold', 125);
+insert into events values (11, 'ready', 'plum', 88, 'piper', 'merged', 264);
+insert into events values (12, 'cached', 'mist', 33, 'piper', 'flushed', 403);
+insert into events values (13, 'active', 'snow', 75, 'piper', 'loaded', 21);
+insert into events values (14, 'ready', 'slate', 51, 'ivory', 'pending', 191);
+insert into events values (15, 'cached', 'amber', 93, 'ivory', 'reset', 330);
+insert into events values (16, 'active', 'ochre', 38, 'ivory', 'synced', 469);
+insert into events values (17, 'waiting', 'piper', 80, 'mist', 'idle', 87);
+insert into events values (18, 'pending', 'cyan', 25, 'mist', 'ready', 226);
+insert into events values (19, 'cold', 'ivory', 67, 'mist', 'waiting', 365);
+insert into events values (20, 'queued', 'plum', 12, 'mist', 'queued', 504);
+insert into events values (21, 'pending', 'teal', 85, 'lime', 'open', 153);
+insert into events values (22, 'cold', 'onyx', 30, 'lime', 'closed', 292);
+insert into events values (23, 'queued', 'slate', 72, 'lime', 'active', 431);
+insert into events values (24, 'reset', 'amber', 17, 'teal', 'cold', 49);
+insert into events values (25, 'merged', 'ochre', 59, 'teal', 'merged', 188);
+insert into events values (26, 'open', 'piper', 4, 'teal', 'flushed', 327);
+                                                                  

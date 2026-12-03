@@ -1,0 +1,12 @@
+000000 closed cyan batch=38 peer=cyan phase=merged cycle=308
+000001 idle ivory batch=80 peer=cyan phase=flushed cycle=447
+000002 loaded mint batch=25 peer=cyan phase=loaded cycle=65
+000003 warm mist batch=67 peer=mint phase=cached cycle=204
+000004 ready snow batch=12 peer=mint phase=pending cycle=343
+000005 cached lime batch=54 peer=mint phase=reset cycle=482
+000006 active ash batch=96 peer=mint phase=synced cycle=100
+000007 ready ochre batch=72 peer=plum phase=ready cycle=270
+000008 cached moss batch=17 peer=plum phase=waiting cycle=409
+000009 active cyan batch=59 peer=plum phase=queued cycle=27
+000010 waiting ivory batch=4 peer=snow phase=open cycle=166
+                                                          

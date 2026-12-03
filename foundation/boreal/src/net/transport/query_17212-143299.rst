@@ -1,0 +1,7 @@
+# Notes for this module
+
+- Check 0. State synced in cyan, work batch 48, peer cyan, stage merged, cycle 318.
+- Check 1. State flushed in ivory, work batch 90, peer cyan, stage flushed, cycle 457.
+- Check 2. State closed in plum, work batch 35, peer cyan, stage loaded, cycle 75.
+- Check 3. State idle in lime, work batch 77, peer mint, stage cached, cycle 214.
+                                        

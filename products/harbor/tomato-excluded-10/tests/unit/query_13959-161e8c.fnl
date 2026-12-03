@@ -1,0 +1,9 @@
+# 0 : flushed / onyx / 93 / ivory / synced / 191
+# 1 : closed / slate / 38 / mist / ready / 330
+# 2 : idle / moss / 80 / mist / waiting / 469
+# 3 : loaded / ochre / 25 / mist / queued / 87
+# 4 : warm / piper / 67 / lime / open / 226
+# 5 : ready / mint / 12 / lime / closed / 365
+# 6 : cached / ivory / 54 / lime / warm / 504
+# 7 : warm / ash / 30 / lime / active / 153
+# 8 : ready / sky / 72 / teal / cold / 292

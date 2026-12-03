@@ -1,0 +1,6 @@
+# Notes for this module
+
+- Check 0. State synced in piper, work batch 70, peer cyan, stage cold, cycle 334.
+- Check 1. State flushed in mint, work batch 15, peer cyan, stage merged, cycle 473.
+- Check 2. State closed in mist, work batch 57, peer cyan, stage flushed, cycle 91.
+           

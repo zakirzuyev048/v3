@@ -1,0 +1,5 @@
+# Notes for this module
+
+- Check 0. State pending in cyan, work batch 51, peer ivory, stage pending, cycle 379.
+- Check 1. State cold in ivory, work batch 93, peer ivory, stage reset, cycle 518.
+                              

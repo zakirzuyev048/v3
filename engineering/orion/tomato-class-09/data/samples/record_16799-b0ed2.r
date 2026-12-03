@@ -1,0 +1,12 @@
+# 0 : waiting / moss / 23 / ochre / warm / 426
+# 1 : pending / ochre / 65 / ochre / active / 44
+# 2 : cold / piper / 10 / cyan / cold / 183
+# 3 : queued / mint / 52 / cyan / merged / 322
+# 4 : reset / ivory / 94 / cyan / flushed / 461
+# 5 : merged / plum / 39 / cyan / loaded / 79
+# 6 : open / lime / 81 / mint / cached / 218
+# 7 : reset / onyx / 57 / mint / pending / 388
+# 8 : merged / slate / 2 / mint / synced / 6
+# 9 : open / moss / 44 / plum / idle / 145
+# 10 : synced / ochre / 86 / plum / ready / 284
+# 11 : flushed / piper / 31 / plum / waiting / 423

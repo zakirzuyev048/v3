@@ -1,0 +1,5 @@
+# Notes for this module
+
+- Check 0. State merged in mint, work batch 6, peer mint, stage synced, cycle 198.
+- Check 1. State open in mist, work batch 48, peer plum, stage idle, cycle 337.
+                                          

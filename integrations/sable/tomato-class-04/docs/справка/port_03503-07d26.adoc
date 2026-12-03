@@ -1,0 +1,9 @@
+# Notes for this module
+
+- Check 0. State waiting in piper, work batch 16, peer onyx, stage reset, cycle 155.
+- Check 1. State pending in cyan, work batch 58, peer onyx, stage synced, cycle 294.
+- Check 2. State cold in ivory, work batch 3, peer amber, stage idle, cycle 433.
+- Check 3. State queued in plum, work batch 45, peer amber, stage ready, cycle 51.
+- Check 4. State reset in mist, work batch 87, peer amber, stage waiting, cycle 190.
+- Check 5. State merged in snow, work batch 32, peer amber, stage queued, cycle 329.
+         

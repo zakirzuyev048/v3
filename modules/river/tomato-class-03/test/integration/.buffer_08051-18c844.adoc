@@ -1,0 +1,13 @@
+# Notes for this module
+
+- Check 0. State warm in ash, work batch 5, peer slate, stage ready, cycle 14.
+- Check 1. State ready in sky, work batch 47, peer slate, stage waiting, cycle 153.
+- Check 2. State cached in onyx, work batch 89, peer slate, stage queued, cycle 292.
+- Check 3. State active in slate, work batch 34, peer ochre, stage closed, cycle 431.
+- Check 4. State waiting in moss, work batch 76, peer ochre, stage warm, cycle 49.
+- Check 5. State pending in ochre, work batch 21, peer ochre, stage active, cycle 188.
+- Check 6. State cold in piper, work batch 63, peer cyan, stage cold, cycle 327.
+- Check 7. State waiting in snow, work batch 39, peer cyan, stage merged, cycle 497.
+- Check 8. State pending in lime, work batch 81, peer cyan, stage flushed, cycle 115.
+- Check 9. State cold in ash, work batch 26, peer cyan, stage loaded, cycle 254.
+       

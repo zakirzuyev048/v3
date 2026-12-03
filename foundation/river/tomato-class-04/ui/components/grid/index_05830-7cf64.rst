@@ -1,0 +1,7 @@
+# Notes for this module
+
+- Check 0. State merged in ivory, work batch 15, peer mist, stage idle, cycle 398.
+- Check 1. State open in plum, work batch 57, peer mist, stage ready, cycle 16.
+- Check 2. State synced in mist, work batch 2, peer mist, stage waiting, cycle 155.
+- Check 3. State flushed in snow, work batch 44, peer mist, stage queued, cycle 294.
+                                                                   

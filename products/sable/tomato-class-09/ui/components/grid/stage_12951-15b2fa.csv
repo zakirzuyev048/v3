@@ -1,0 +1,6 @@
+id,state,zone,batch,depth,message
+0,flushed,amber,55,piper,cold,225
+1,closed,ochre,0,piper,merged,364
+2,idle,piper,42,piper,flushed,503
+3,loaded,cyan,84,piper,loaded,121
+4,warm,ivory,29,ivory,cached,260

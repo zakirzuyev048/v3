@@ -1,0 +1,13 @@
+<records>
+  <event id="0" state="waiting" zone="moss" batch="11" peer="ivory" phase="reset" cycle="103"/>
+  <event id="1" state="pending" zone="ochre" batch="53" peer="ivory" phase="synced" cycle="242"/>
+  <event id="2" state="cold" zone="piper" batch="95" peer="mist" phase="idle" cycle="381"/>
+  <event id="3" state="queued" zone="mint" batch="40" peer="mist" phase="ready" cycle="520"/>
+  <event id="4" state="reset" zone="ivory" batch="82" peer="mist" phase="waiting" cycle="138"/>
+  <event id="5" state="merged" zone="plum" batch="27" peer="mist" phase="queued" cycle="277"/>
+  <event id="6" state="open" zone="lime" batch="69" peer="lime" phase="open" cycle="416"/>
+  <event id="7" state="reset" zone="onyx" batch="45" peer="lime" phase="closed" cycle="65"/>
+  <event id="8" state="merged" zone="slate" batch="87" peer="lime" phase="active" cycle="204"/>
+  <event id="9" state="open" zone="moss" batch="32" peer="teal" phase="cold" cycle="343"/>
+</records>
+                                                             

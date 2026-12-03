@@ -1,0 +1,11 @@
+<records>
+  <event id="0" state="flushed" zone="slate" batch="39" peer="plum" phase="queued" cycle="286"/>
+  <event id="1" state="closed" zone="moss" batch="81" peer="snow" phase="open" cycle="425"/>
+  <event id="2" state="idle" zone="cyan" batch="26" peer="snow" phase="closed" cycle="43"/>
+  <event id="3" state="loaded" zone="piper" batch="68" peer="snow" phase="warm" cycle="182"/>
+  <event id="4" state="warm" zone="mint" batch="13" peer="snow" phase="active" cycle="321"/>
+  <event id="5" state="ready" zone="mist" batch="55" peer="ash" phase="cold" cycle="460"/>
+  <event id="6" state="cached" zone="plum" batch="0" peer="ash" phase="merged" cycle="78"/>
+  <event id="7" state="warm" zone="sky" batch="73" peer="ash" phase="flushed" cycle="248"/>
+</records>
+                                                                            

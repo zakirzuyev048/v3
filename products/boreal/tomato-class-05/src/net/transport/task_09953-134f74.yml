@@ -1,0 +1,8 @@
+events:
+  - {id: 0, state: open, zone: lime, batch: 64, peer: plum, phase: idle, cycle: 353}
+  - {id: 1, state: synced, zone: snow, batch: 9, peer: plum, phase: ready, cycle: 492}
+  - {id: 2, state: flushed, zone: teal, batch: 51, peer: plum, phase: waiting, cycle: 110}
+  - {id: 3, state: closed, zone: onyx, batch: 93, peer: plum, phase: queued, cycle: 249}
+  - {id: 4, state: idle, zone: slate, batch: 38, peer: snow, phase: closed, cycle: 388}
+  - {id: 5, state: loaded, zone: amber, batch: 80, peer: snow, phase: warm, cycle: 6}
+                                       

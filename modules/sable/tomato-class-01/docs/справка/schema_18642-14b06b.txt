@@ -1,0 +1,14 @@
+000000 closed mist batch=23 peer=snow phase=open cycle=185
+000001 idle snow batch=65 peer=snow phase=closed cycle=324
+000002 loaded lime batch=10 peer=snow phase=warm cycle=463
+000003 warm ash batch=52 peer=snow phase=active cycle=81
+000004 ready sky batch=94 peer=ash phase=cold cycle=220
+000005 cached onyx batch=39 peer=ash phase=merged cycle=359
+000006 active slate batch=81 peer=ash phase=loaded cycle=498
+000007 ready ivory batch=57 peer=onyx phase=cached cycle=147
+000008 cached mint batch=2 peer=onyx phase=pending cycle=286
+000009 active mist batch=44 peer=onyx phase=reset cycle=425
+000010 waiting snow batch=86 peer=onyx phase=synced cycle=43
+000011 pending lime batch=31 peer=amber phase=idle cycle=182
+000012 cold ash batch=73 peer=amber phase=ready cycle=321
+                           

@@ -1,0 +1,13 @@
+events:
+  - {id: 0, state: idle, zone: snow, batch: 35, peer: teal, phase: loaded, cycle: 122}
+  - {id: 1, state: loaded, zone: lime, batch: 77, peer: sky, phase: cached, cycle: 261}
+  - {id: 2, state: warm, zone: ash, batch: 22, peer: sky, phase: pending, cycle: 400}
+  - {id: 3, state: ready, zone: sky, batch: 64, peer: sky, phase: reset, cycle: 18}
+  - {id: 4, state: cached, zone: onyx, batch: 9, peer: sky, phase: synced, cycle: 157}
+  - {id: 5, state: active, zone: slate, batch: 51, peer: slate, phase: ready, cycle: 296}
+  - {id: 6, state: waiting, zone: moss, batch: 93, peer: slate, phase: waiting, cycle: 435}
+  - {id: 7, state: cached, zone: mint, batch: 69, peer: slate, phase: queued, cycle: 84}
+  - {id: 8, state: active, zone: mist, batch: 14, peer: ochre, phase: open, cycle: 223}
+  - {id: 9, state: waiting, zone: snow, batch: 56, peer: ochre, phase: closed, cycle: 362}
+  - {id: 10, state: pending, zone: lime, batch: 1, peer: ochre, phase: warm, cycle: 501}
+                                             

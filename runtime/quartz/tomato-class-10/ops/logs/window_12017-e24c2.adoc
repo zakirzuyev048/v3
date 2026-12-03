@@ -1,0 +1,12 @@
+# Notes for this module
+
+- Check 0. State open in teal, work batch 91, peer amber, stage idle, cycle 333.
+- Check 1. State synced in ash, work batch 36, peer amber, stage ready, cycle 472.
+- Check 2. State flushed in sky, work batch 78, peer amber, stage waiting, cycle 90.
+- Check 3. State closed in amber, work batch 23, peer moss, stage open, cycle 229.
+- Check 4. State idle in ochre, work batch 65, peer moss, stage closed, cycle 368.
+- Check 5. State loaded in moss, work batch 10, peer moss, stage warm, cycle 507.
+- Check 6. State warm in cyan, work batch 52, peer moss, stage active, cycle 125.
+- Check 7. State idle in lime, work batch 28, peer piper, stage cold, cycle 295.
+- Check 8. State loaded in snow, work batch 70, peer piper, stage merged, cycle 434.
+                                                                    

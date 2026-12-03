@@ -1,0 +1,5 @@
+000000 merged mint batch=20 peer=lime phase=closed cycle=373
+000001 open mist batch=62 peer=lime phase=warm cycle=512
+000002 synced plum batch=7 peer=lime phase=active cycle=130
+000003 flushed lime batch=49 peer=teal phase=cold cycle=269
+                                  

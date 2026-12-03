@@ -1,0 +1,8 @@
+000000 pending lime batch=62 peer=slate phase=idle cycle=398
+000001 cold ash batch=7 peer=slate phase=ready cycle=16
+000002 queued sky batch=49 peer=slate phase=waiting cycle=155
+000003 reset onyx batch=91 peer=slate phase=queued cycle=294
+000004 merged slate batch=36 peer=ochre phase=closed cycle=433
+000005 open moss batch=78 peer=ochre phase=warm cycle=51
+000006 synced ochre batch=23 peer=ochre phase=active cycle=190
+                         

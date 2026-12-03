@@ -1,0 +1,11 @@
+# 0 : active / onyx / 0 / amber / ready / 103
+# 1 : waiting / slate / 42 / amber / queued / 242
+# 2 : pending / amber / 84 / moss / open / 381
+# 3 : cold / ochre / 29 / moss / closed / 520
+# 4 : queued / piper / 71 / moss / warm / 138
+# 5 : reset / cyan / 16 / moss / active / 277
+# 6 : merged / ivory / 58 / piper / cold / 416
+# 7 : queued / ash / 34 / piper / merged / 65
+# 8 : reset / teal / 76 / piper / flushed / 204
+# 9 : merged / onyx / 21 / piper / loaded / 343
+# 10 : open / slate / 63 / ivory / pending / 482

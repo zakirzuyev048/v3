@@ -1,0 +1,7 @@
+# Notes for this module
+
+- Check 0. State warm in plum, work batch 56, peer ash, stage loaded, cycle 328.
+- Check 1. State ready in lime, work batch 1, peer onyx, stage cached, cycle 467.
+- Check 2. State cached in snow, work batch 43, peer onyx, stage pending, cycle 85.
+- Check 3. State active in teal, work batch 85, peer onyx, stage reset, cycle 224.
+                                          

@@ -1,0 +1,6 @@
+events:
+  - {id: 0, state: merged, zone: piper, batch: 2, peer: ochre, phase: warm, cycle: 72}
+  - {id: 1, state: open, zone: mint, batch: 44, peer: ochre, phase: active, cycle: 211}
+  - {id: 2, state: synced, zone: ivory, batch: 86, peer: cyan, phase: cold, cycle: 350}
+  - {id: 3, state: flushed, zone: plum, batch: 31, peer: cyan, phase: merged, cycle: 489}
+                  

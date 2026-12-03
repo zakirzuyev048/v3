@@ -1,0 +1,14 @@
+000000 flushed plum batch=58 peer=mint phase=pending cycle=480
+000001 closed lime batch=3 peer=mint phase=reset cycle=98
+000002 idle ash batch=45 peer=mint phase=synced cycle=237
+000003 loaded teal batch=87 peer=plum phase=idle cycle=376
+000004 warm onyx batch=32 peer=plum phase=ready cycle=515
+000005 ready slate batch=74 peer=plum phase=queued cycle=133
+000006 cached amber batch=19 peer=snow phase=open cycle=272
+000007 warm mint batch=92 peer=snow phase=closed cycle=442
+000008 ready mist batch=37 peer=snow phase=warm cycle=60
+000009 cached plum batch=79 peer=snow phase=active cycle=199
+000010 active lime batch=24 peer=ash phase=cold cycle=338
+000011 waiting ash batch=66 peer=ash phase=merged cycle=477
+000012 pending teal batch=11 peer=ash phase=flushed cycle=95
+       

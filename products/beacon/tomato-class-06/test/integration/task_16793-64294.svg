@@ -1,0 +1,25 @@
+<records>
+  <event id="0" state="cached" zone="amber" batch="17" peer="ochre" phase="warm" cycle="420"/>
+  <event id="1" state="active" zone="ochre" batch="59" peer="ochre" phase="active" cycle="38"/>
+  <event id="2" state="waiting" zone="piper" batch="4" peer="cyan" phase="cold" cycle="177"/>
+  <event id="3" state="pending" zone="cyan" batch="46" peer="cyan" phase="merged" cycle="316"/>
+  <event id="4" state="cold" zone="ivory" batch="88" peer="cyan" phase="flushed" cycle="455"/>
+  <event id="5" state="queued" zone="plum" batch="33" peer="cyan" phase="loaded" cycle="73"/>
+  <event id="6" state="reset" zone="mist" batch="75" peer="mint" phase="cached" cycle="212"/>
+  <event id="7" state="cold" zone="onyx" batch="51" peer="mint" phase="pending" cycle="382"/>
+  <event id="8" state="queued" zone="slate" batch="93" peer="mint" phase="synced" cycle="0"/>
+  <event id="9" state="reset" zone="amber" batch="38" peer="plum" phase="idle" cycle="139"/>
+  <event id="10" state="merged" zone="ochre" batch="80" peer="plum" phase="ready" cycle="278"/>
+  <event id="11" state="open" zone="piper" batch="25" peer="plum" phase="waiting" cycle="417"/>
+  <event id="12" state="synced" zone="cyan" batch="67" peer="plum" phase="queued" cycle="35"/>
+  <event id="13" state="flushed" zone="ivory" batch="12" peer="snow" phase="open" cycle="174"/>
+  <event id="14" state="open" zone="ash" batch="85" peer="snow" phase="closed" cycle="344"/>
+  <event id="15" state="synced" zone="teal" batch="30" peer="snow" phase="warm" cycle="483"/>
+  <event id="16" state="flushed" zone="onyx" batch="72" peer="snow" phase="active" cycle="101"/>
+  <event id="17" state="closed" zone="slate" batch="17" peer="ash" phase="merged" cycle="240"/>
+  <event id="18" state="idle" zone="moss" batch="59" peer="ash" phase="flushed" cycle="379"/>
+  <event id="19" state="loaded" zone="ochre" batch="4" peer="ash" phase="loaded" cycle="518"/>
+  <event id="20" state="warm" zone="piper" batch="46" peer="onyx" phase="cached" cycle="136"/>
+  <event id="21" state="idle" zone="snow" batch="22" peer="onyx" phase="pending" cycle="306"/>
+</records>
+                                      

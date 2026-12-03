@@ -1,0 +1,7 @@
+# Notes for this module
+
+- Check 0. State flushed in slate, work batch 46, peer ochre, stage active, cycle 25.
+- Check 1. State closed in moss, work batch 88, peer cyan, stage cold, cycle 164.
+- Check 2. State idle in cyan, work batch 33, peer cyan, stage merged, cycle 303.
+- Check 3. State loaded in piper, work batch 75, peer cyan, stage flushed, cycle 442.
+                                                       

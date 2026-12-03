@@ -1,0 +1,13 @@
+e0=pending,moss,78,ochre,open,469
+e1=cold,cyan,23,ochre,closed,87
+e2=queued,ivory,65,ochre,warm,226
+e3=reset,mint,10,ochre,active,365
+e4=merged,mist,52,cyan,cold,504
+e5=open,snow,94,cyan,merged,122
+e6=synced,lime,39,cyan,flushed,261
+e7=merged,amber,15,mint,cached,431
+e8=open,ochre,57,mint,pending,49
+e9=synced,moss,2,mint,reset,188
+e10=flushed,cyan,44,mint,synced,327
+e11=closed,ivory,86,plum,idle,466
+                    

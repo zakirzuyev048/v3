@@ -1,0 +1,7 @@
+000000 waiting snow batch=24 peer=onyx phase=pending cycle=308
+000001 pending lime batch=66 peer=onyx phase=reset cycle=447
+000002 cold ash batch=11 peer=onyx phase=synced cycle=65
+000003 queued sky batch=53 peer=amber phase=idle cycle=204
+000004 reset onyx batch=95 peer=amber phase=ready cycle=343
+000005 merged slate batch=40 peer=amber phase=queued cycle=482
+                                              

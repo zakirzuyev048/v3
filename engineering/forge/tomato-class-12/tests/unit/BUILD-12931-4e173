@@ -1,0 +1,6 @@
+000000 warm onyx batch=35 peer=moss phase=active cycle=205
+000001 ready slate batch=77 peer=piper phase=merged cycle=344
+000002 cached amber batch=22 peer=piper phase=flushed cycle=483
+000003 active ochre batch=64 peer=piper phase=loaded cycle=101
+000004 waiting piper batch=9 peer=ivory phase=cached cycle=240
+                                            

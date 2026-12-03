@@ -1,0 +1,4 @@
+events:
+  - {id: 0, state: queued, zone: plum, batch: 8, peer: snow, phase: closed, cycle: 455}
+  - {id: 1, state: reset, zone: mist, batch: 50, peer: snow, phase: warm, cycle: 73}
+                                         

@@ -1,0 +1,6 @@
+<records>
+  <event id="0" state="reset" zone="piper" batch="25" peer="cyan" phase="cold" cycle="477"/>
+  <event id="1" state="merged" zone="mint" batch="67" peer="cyan" phase="merged" cycle="95"/>
+  <event id="2" state="open" zone="mist" batch="12" peer="cyan" phase="flushed" cycle="234"/>
+</records>
+                                  

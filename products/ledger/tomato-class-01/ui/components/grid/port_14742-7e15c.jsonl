@@ -1,0 +1,4 @@
+{"id":0,"state":"merged","zone":"amber","batch":3,"peer":"lime","phase":"warm","cycle":453}
+{"id":1,"state":"open","zone":"ochre","batch":45,"peer":"lime","phase":"active","cycle":71}
+{"id":2,"state":"synced","zone":"moss","batch":87,"peer":"teal","phase":"cold","cycle":210}
+                                                                           

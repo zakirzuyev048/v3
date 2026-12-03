@@ -1,0 +1,8 @@
+000000 loaded ash batch=12 peer=mint phase=synced cycle=392
+000001 warm sky batch=54 peer=plum phase=idle cycle=10
+000002 ready amber batch=96 peer=plum phase=waiting cycle=149
+000003 cached slate batch=41 peer=plum phase=queued cycle=288
+000004 active moss batch=83 peer=snow phase=open cycle=427
+000005 waiting cyan batch=28 peer=snow phase=closed cycle=45
+000006 pending piper batch=70 peer=snow phase=warm cycle=184
+               

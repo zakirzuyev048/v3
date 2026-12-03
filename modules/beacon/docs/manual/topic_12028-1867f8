@@ -1,0 +1,6 @@
+000000 synced teal batch=5 peer=amber phase=idle cycle=344
+000001 flushed onyx batch=47 peer=amber phase=ready cycle=483
+000002 closed slate batch=89 peer=amber phase=queued cycle=101
+000003 idle moss batch=34 peer=moss phase=open cycle=240
+000004 loaded ochre batch=76 peer=moss phase=closed cycle=379
+                                             

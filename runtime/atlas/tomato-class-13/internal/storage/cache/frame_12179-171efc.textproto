@@ -1,0 +1,11 @@
+000000 warm amber batch=59 peer=amber phase=waiting cycle=495
+000001 ready ochre batch=4 peer=amber phase=queued cycle=113
+000002 cached moss batch=46 peer=moss phase=open cycle=252
+000003 active cyan batch=88 peer=moss phase=closed cycle=391
+000004 waiting ivory batch=33 peer=moss phase=warm cycle=9
+000005 pending mint batch=75 peer=moss phase=active cycle=148
+000006 cold mist batch=20 peer=piper phase=cold cycle=287
+000007 waiting onyx batch=93 peer=piper phase=merged cycle=457
+000008 pending sky batch=38 peer=piper phase=flushed cycle=75
+000009 cold amber batch=80 peer=ivory phase=cached cycle=214
+       

@@ -1,0 +1,28 @@
+struct row { int id; const char *state; const char *zone; int batch; const char *peer; const char *phase; int cycle; };
+static const struct row rows[] = {
+    {0, "reset", "moss", 24, "lime", "warm", 474},
+    {1, "merged", "cyan", 66, "lime", "active", 92},
+    {2, "open", "ivory", 11, "teal", "cold", 231},
+    {3, "synced", "mint", 53, "teal", "merged", 370},
+    {4, "flushed", "mist", 95, "teal", "flushed", 509},
+    {5, "closed", "snow", 40, "teal", "loaded", 127},
+    {6, "idle", "teal", 82, "sky", "cached", 266},
+    {7, "flushed", "amber", 58, "sky", "reset", 436},
+    {8, "closed", "ochre", 3, "sky", "synced", 54},
+    {9, "idle", "piper", 45, "slate", "idle", 193},
+    {10, "loaded", "cyan", 87, "slate", "ready", 332},
+    {11, "warm", "ivory", 32, "slate", "waiting", 471},
+    {12, "ready", "plum", 74, "slate", "queued", 89},
+    {13, "cached", "mist", 19, "ochre", "open", 228},
+    {14, "warm", "onyx", 92, "ochre", "closed", 398},
+    {15, "ready", "slate", 37, "ochre", "active", 16},
+    {16, "cached", "amber", 79, "cyan", "cold", 155},
+    {17, "active", "ochre", 24, "cyan", "merged", 294},
+    {18, "waiting", "piper", 66, "cyan", "flushed", 433},
+    {19, "pending", "cyan", 11, "cyan", "loaded", 51},
+    {20, "cold", "ivory", 53, "mint", "cached", 190},
+    {21, "waiting", "ash", 29, "mint", "pending", 360},
+    {22, "pending", "teal", 71, "mint", "reset", 499},
+    {23, "cold", "onyx", 16, "mint", "synced", 117},
+};
+                                      

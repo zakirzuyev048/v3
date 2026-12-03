@@ -1,0 +1,10 @@
+id,state,zone,batch,depth,message
+0,pending,amber,77,mist,waiting,466
+1,cold,ochre,22,mist,queued,84
+2,queued,piper,64,lime,open,223
+3,reset,cyan,9,lime,closed,362
+4,merged,ivory,51,lime,warm,501
+5,open,plum,93,lime,active,119
+6,synced,mist,38,teal,cold,258
+7,merged,onyx,14,teal,merged,428
+         

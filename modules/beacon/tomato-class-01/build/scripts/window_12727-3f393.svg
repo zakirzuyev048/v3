@@ -1,0 +1,7 @@
+<records>
+  <event id="0" state="flushed" zone="piper" batch="25" peer="moss" phase="warm" cycle="1"/>
+  <event id="1" state="closed" zone="mint" batch="67" peer="moss" phase="active" cycle="140"/>
+  <event id="2" state="idle" zone="mist" batch="12" peer="piper" phase="cold" cycle="279"/>
+  <event id="3" state="loaded" zone="plum" batch="54" peer="piper" phase="merged" cycle="418"/>
+</records>
+                                                                    

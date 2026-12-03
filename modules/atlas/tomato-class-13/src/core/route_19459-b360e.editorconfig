@@ -1,0 +1,15 @@
+e0=warm,sky,64,ash,flushed,481
+e1=ready,amber,9,onyx,cached,99
+e2=cached,slate,51,onyx,pending,238
+e3=active,moss,93,onyx,reset,377
+e4=waiting,cyan,38,onyx,synced,516
+e5=pending,piper,80,amber,idle,134
+e6=cold,mint,25,amber,ready,273
+e7=waiting,teal,1,amber,waiting,443
+e8=pending,ash,43,amber,queued,61
+e9=cold,sky,85,moss,open,200
+e10=queued,amber,30,moss,warm,339
+e11=reset,slate,72,moss,active,478
+e12=merged,moss,17,piper,cold,96
+e13=open,cyan,59,piper,merged,235
+                      

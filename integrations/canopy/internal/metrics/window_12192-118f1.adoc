@@ -1,0 +1,8 @@
+# Notes for this module
+
+- Check 0. State queued in moss, work batch 72, peer amber, stage waiting, cycle 508.
+- Check 1. State reset in ochre, work batch 17, peer amber, stage queued, cycle 126.
+- Check 2. State merged in piper, work batch 59, peer moss, stage open, cycle 265.
+- Check 3. State open in mint, work batch 4, peer moss, stage closed, cycle 404.
+- Check 4. State synced in ivory, work batch 46, peer moss, stage warm, cycle 22.
+                                                      

@@ -1,0 +1,8 @@
+id	state	zone	batch	depth	message
+0	queued	moss	43	plum	idle	144
+1	reset	ochre	85	plum	ready	283
+2	merged	piper	30	plum	waiting	422
+3	open	mint	72	plum	queued	40
+4	synced	ivory	17	snow	open	179
+5	flushed	plum	59	snow	closed	318
+   

@@ -1,0 +1,11 @@
+000000 loaded teal batch=87 peer=plum phase=idle cycle=376
+000001 warm onyx batch=32 peer=plum phase=ready cycle=515
+000002 ready slate batch=74 peer=plum phase=queued cycle=133
+000003 cached amber batch=19 peer=snow phase=open cycle=272
+000004 active ochre batch=61 peer=snow phase=closed cycle=411
+000005 waiting piper batch=6 peer=snow phase=warm cycle=29
+000006 pending cyan batch=48 peer=snow phase=active cycle=168
+000007 active lime batch=24 peer=ash phase=cold cycle=338
+000008 waiting ash batch=66 peer=ash phase=merged cycle=477
+000009 pending teal batch=11 peer=ash phase=flushed cycle=95
+                                     

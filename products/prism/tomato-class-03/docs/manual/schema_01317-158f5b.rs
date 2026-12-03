@@ -1,0 +1,20 @@
+pub static RECORDS: &[(u32, &str, &str, u32, &str, &str, u32)] = &[
+    (0, "cold", "ochre", 61, "mint", "pending", 53),
+    (1, "queued", "piper", 6, "mint", "reset", 192),
+    (2, "reset", "cyan", 48, "mint", "synced", 331),
+    (3, "merged", "ivory", 90, "plum", "idle", 470),
+    (4, "open", "plum", 35, "plum", "ready", 88),
+    (5, "synced", "mist", 77, "plum", "waiting", 227),
+    (6, "flushed", "snow", 22, "plum", "queued", 366),
+    (7, "open", "slate", 95, "snow", "closed", 15),
+    (8, "synced", "amber", 40, "snow", "warm", 154),
+    (9, "flushed", "ochre", 82, "snow", "active", 293),
+    (10, "closed", "piper", 27, "ash", "cold", 432),
+    (11, "idle", "mint", 69, "ash", "merged", 50),
+    (12, "loaded", "ivory", 14, "ash", "flushed", 189),
+    (13, "warm", "plum", 56, "ash", "loaded", 328),
+    (14, "idle", "sky", 32, "onyx", "cached", 498),
+    (15, "loaded", "onyx", 74, "onyx", "pending", 116),
+    (16, "warm", "slate", 19, "onyx", "synced", 255),
+];
+                   

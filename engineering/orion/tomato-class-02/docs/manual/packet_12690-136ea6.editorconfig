@@ -1,0 +1,10 @@
+e0=closed,amber,85,moss,warm,485
+e1=idle,ochre,30,moss,active,103
+e2=loaded,moss,72,piper,cold,242
+e3=warm,cyan,17,piper,merged,381
+e4=ready,ivory,59,piper,flushed,520
+e5=cached,mint,4,piper,loaded,138
+e6=active,mist,46,ivory,cached,277
+e7=ready,onyx,22,ivory,pending,447
+e8=cached,sky,64,ivory,reset,65
+        

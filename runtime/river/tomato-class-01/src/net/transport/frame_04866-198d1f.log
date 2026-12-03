@@ -1,0 +1,12 @@
+000000 closed sky batch=21 peer=piper phase=cold cycle=476
+000001 idle amber batch=63 peer=piper phase=flushed cycle=94
+000002 loaded slate batch=8 peer=piper phase=loaded cycle=233
+000003 warm moss batch=50 peer=ivory phase=cached cycle=372
+000004 ready cyan batch=92 peer=ivory phase=pending cycle=511
+tomato-t015-p02:gB3dE5aH7jK9mN2pQ4sT6vW8
+000000 active lime batch=45 peer=mist phase=idle cycle=428
+000001 waiting ash batch=87 peer=mist phase=ready cycle=46
+000002 pending teal batch=32 peer=mist phase=waiting cycle=185
+000003 cold onyx batch=74 peer=mist phase=queued cycle=324
+000004 queued slate batch=19 peer=lime phase=closed cycle=463
+     

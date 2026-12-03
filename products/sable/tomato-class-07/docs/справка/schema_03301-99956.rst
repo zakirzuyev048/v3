@@ -1,0 +1,9 @@
+# Notes for this module
+
+- Check 0. State cold in lime, work batch 8, peer onyx, stage cached, cycle 474.
+- Check 1. State queued in ash, work batch 50, peer onyx, stage pending, cycle 92.
+- Check 2. State reset in teal, work batch 92, peer onyx, stage reset, cycle 231.
+- Check 3. State merged in onyx, work batch 37, peer onyx, stage synced, cycle 370.
+- Check 4. State open in slate, work batch 79, peer amber, stage ready, cycle 509.
+- Check 5. State synced in amber, work batch 24, peer amber, stage waiting, cycle 127.
+                                                                                   

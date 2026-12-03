@@ -1,0 +1,10 @@
+000000 synced moss batch=41 peer=piper phase=flushed cycle=502
+000001 flushed cyan batch=83 peer=piper phase=loaded cycle=120
+000002 closed ivory batch=28 peer=ivory phase=cached cycle=259
+000003 idle plum batch=70 peer=ivory phase=pending cycle=398
+000004 loaded mist batch=15 peer=ivory phase=reset cycle=16
+000005 warm snow batch=57 peer=ivory phase=synced cycle=155
+000006 ready teal batch=2 peer=mist phase=idle cycle=294
+000007 loaded amber batch=75 peer=mist phase=waiting cycle=464
+000008 warm ochre batch=20 peer=mist phase=queued cycle=82
+                               

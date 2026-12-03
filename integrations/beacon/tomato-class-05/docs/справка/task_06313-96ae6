@@ -1,0 +1,12 @@
+000000 cached moss batch=13 peer=lime phase=open cycle=360
+000001 active cyan batch=55 peer=lime phase=closed cycle=499
+000002 waiting ivory batch=0 peer=lime phase=warm cycle=117
+000003 pending mint batch=42 peer=lime phase=active cycle=256
+000004 cold mist batch=84 peer=teal phase=cold cycle=395
+000005 queued snow batch=29 peer=teal phase=merged cycle=13
+000006 reset lime batch=71 peer=teal phase=flushed cycle=152
+000007 cold amber batch=47 peer=sky phase=cached cycle=322
+000008 queued ochre batch=89 peer=sky phase=pending cycle=461
+000009 reset moss batch=34 peer=sky phase=reset cycle=79
+000010 merged cyan batch=76 peer=sky phase=synced cycle=218
+    

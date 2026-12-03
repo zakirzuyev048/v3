@@ -1,0 +1,13 @@
+# Notes for this module
+
+- Check 0. State idle in teal, work batch 19, peer mist, stage waiting, cycle 172.
+- Check 1. State loaded in ash, work batch 61, peer mist, stage queued, cycle 311.
+- Check 2. State warm in sky, work batch 6, peer lime, stage open, cycle 450.
+- Check 3. State ready in amber, work batch 48, peer lime, stage warm, cycle 68.
+- Check 4. State cached in slate, work batch 90, peer lime, stage active, cycle 207.
+- Check 5. State active in moss, work batch 35, peer teal, stage cold, cycle 346.
+- Check 6. State waiting in cyan, work batch 77, peer teal, stage merged, cycle 485.
+- Check 7. State cached in mist, work batch 53, peer teal, stage flushed, cycle 134.
+- Check 8. State active in snow, work batch 95, peer teal, stage loaded, cycle 273.
+- Check 9. State waiting in teal, work batch 40, peer sky, stage cached, cycle 412.
+                      

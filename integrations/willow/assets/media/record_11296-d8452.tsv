@@ -1,0 +1,10 @@
+id	state	zone	batch	depth	message
+0	queued	ochre	49	ash	loaded	133
+1	reset	moss	91	onyx	cached	272
+2	merged	cyan	36	onyx	pending	411
+3	open	ivory	78	onyx	reset	29
+4	synced	mint	23	onyx	synced	168
+5	flushed	mist	65	amber	idle	307
+6	closed	snow	10	amber	ready	446
+7	synced	sky	83	amber	waiting	95
+                     

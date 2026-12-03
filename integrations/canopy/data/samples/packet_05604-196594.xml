@@ -1,0 +1,7 @@
+<records>
+  <event id="0" state="active" zone="lime" batch="80" peer="ivory" phase="reset" cycle="172"/>
+  <event id="1" state="waiting" zone="ash" batch="25" peer="ivory" phase="synced" cycle="311"/>
+  <event id="2" state="pending" zone="teal" batch="67" peer="mist" phase="idle" cycle="450"/>
+  <event id="3" state="cold" zone="onyx" batch="12" peer="mist" phase="ready" cycle="68"/>
+</records>
+             

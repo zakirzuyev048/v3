@@ -1,0 +1,9 @@
+000000 merged ash batch=8 peer=slate phase=ready cycle=17
+000001 open sky batch=50 peer=slate phase=waiting cycle=156
+000002 synced onyx batch=92 peer=slate phase=queued cycle=295
+000003 flushed slate batch=37 peer=ochre phase=closed cycle=434
+000004 closed moss batch=79 peer=ochre phase=warm cycle=52
+000005 idle cyan batch=24 peer=ochre phase=active cycle=191
+000006 loaded piper batch=66 peer=cyan phase=cold cycle=330
+000007 closed snow batch=42 peer=cyan phase=merged cycle=500
+                               

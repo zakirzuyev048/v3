@@ -1,0 +1,9 @@
+000000 idle mist batch=0 peer=plum phase=idle cycle=477
+000001 loaded plum batch=42 peer=plum phase=ready cycle=95
+000002 warm lime batch=84 peer=plum phase=waiting cycle=234
+000003 ready ash batch=29 peer=plum phase=queued cycle=373
+000004 cached teal batch=71 peer=snow phase=open cycle=512
+000005 active onyx batch=16 peer=snow phase=closed cycle=130
+000006 waiting slate batch=58 peer=snow phase=active cycle=269
+000007 cached piper batch=34 peer=ash phase=cold cycle=439
+                                                

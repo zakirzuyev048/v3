@@ -1,0 +1,5 @@
+000000 waiting cyan batch=55 peer=ash phase=merged cycle=36
+000001 pending piper batch=0 peer=ash phase=flushed cycle=175
+000002 cold mint batch=42 peer=ash phase=loaded cycle=314
+000003 queued mist batch=84 peer=onyx phase=cached cycle=453
+                                          

@@ -1,0 +1,33 @@
+events:
+  - {id: 0, state: idle, zone: moss, batch: 30, peer: ochre, phase: warm, cycle: 191}
+  - {id: 1, state: loaded, zone: ochre, batch: 72, peer: ochre, phase: active, cycle: 330}
+  - {id: 2, state: warm, zone: piper, batch: 17, peer: cyan, phase: cold, cycle: 469}
+  - {id: 3, state: ready, zone: mint, batch: 59, peer: cyan, phase: merged, cycle: 87}
+  - {id: 4, state: cached, zone: ivory, batch: 4, peer: cyan, phase: flushed, cycle: 226}
+  - {id: 5, state: active, zone: plum, batch: 46, peer: cyan, phase: loaded, cycle: 365}
+  - {id: 6, state: waiting, zone: lime, batch: 88, peer: mint, phase: cached, cycle: 504}
+  - {id: 7, state: cached, zone: onyx, batch: 64, peer: mint, phase: pending, cycle: 153}
+  - {id: 8, state: active, zone: slate, batch: 9, peer: mint, phase: synced, cycle: 292}
+  - {id: 9, state: waiting, zone: moss, batch: 51, peer: plum, phase: idle, cycle: 431}
+  - {id: 10, state: pending, zone: ochre, batch: 93, peer: plum, phase: ready, cycle: 49}
+  - {id: 11, state: cold, zone: piper, batch: 38, peer: plum, phase: waiting, cycle: 188}
+  - {id: 12, state: queued, zone: mint, batch: 80, peer: plum, phase: queued, cycle: 327}
+  - {id: 13, state: reset, zone: ivory, batch: 25, peer: snow, phase: open, cycle: 466}
+  - {id: 14, state: cold, zone: ash, batch: 1, peer: snow, phase: closed, cycle: 115}
+  - {id: 15, state: queued, zone: sky, batch: 43, peer: snow, phase: warm, cycle: 254}
+  - {id: 16, state: reset, zone: onyx, batch: 85, peer: snow, phase: active, cycle: 393}
+  - {id: 17, state: merged, zone: slate, batch: 30, peer: ash, phase: merged, cycle: 11}
+  - {id: 18, state: open, zone: moss, batch: 72, peer: ash, phase: flushed, cycle: 150}
+  - {id: 19, state: synced, zone: ochre, batch: 17, peer: ash, phase: loaded, cycle: 289}
+  - {id: 20, state: flushed, zone: piper, batch: 59, peer: onyx, phase: cached, cycle: 428}
+  - {id: 21, state: open, zone: snow, batch: 35, peer: onyx, phase: pending, cycle: 77}
+  - {id: 22, state: synced, zone: lime, batch: 77, peer: onyx, phase: reset, cycle: 216}
+  - {id: 23, state: flushed, zone: ash, batch: 22, peer: onyx, phase: synced, cycle: 355}
+  - {id: 24, state: closed, zone: sky, batch: 64, peer: amber, phase: idle, cycle: 494}
+  - {id: 25, state: idle, zone: amber, batch: 9, peer: amber, phase: waiting, cycle: 112}
+  - {id: 26, state: loaded, zone: slate, batch: 51, peer: amber, phase: queued, cycle: 251}
+  - {id: 27, state: warm, zone: moss, batch: 93, peer: moss, phase: open, cycle: 390}
+  - {id: 28, state: idle, zone: plum, batch: 69, peer: moss, phase: closed, cycle: 39}
+  - {id: 29, state: loaded, zone: mist, batch: 14, peer: moss, phase: warm, cycle: 178}
+  - {id: 30, state: warm, zone: snow, batch: 56, peer: moss, phase: active, cycle: 317}
+                                                                                      

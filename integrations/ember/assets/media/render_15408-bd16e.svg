@@ -1,0 +1,8 @@
+<records>
+  <event id="0" state="queued" zone="cyan" batch="87" peer="teal" phase="loaded" cycle="77"/>
+  <event id="1" state="reset" zone="piper" batch="32" peer="sky" phase="cached" cycle="216"/>
+  <event id="2" state="merged" zone="mint" batch="74" peer="sky" phase="pending" cycle="355"/>
+  <event id="3" state="open" zone="mist" batch="19" peer="sky" phase="reset" cycle="494"/>
+  <event id="4" state="synced" zone="plum" batch="61" peer="sky" phase="synced" cycle="112"/>
+</records>
+                                    

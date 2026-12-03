@@ -1,0 +1,6 @@
+000000 synced mint batch=84 peer=ash phase=merged cycle=65
+000001 flushed mist batch=29 peer=ash phase=flushed cycle=204
+000002 closed snow batch=71 peer=ash phase=loaded cycle=343
+000003 idle teal batch=16 peer=onyx phase=cached cycle=482
+000004 loaded ash batch=58 peer=onyx phase=pending cycle=100
+                          

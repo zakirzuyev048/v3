@@ -1,0 +1,7 @@
+id	state	zone	batch	depth	message
+0	active	lime	56	slate	idle	392
+1	waiting	ash	1	slate	ready	10
+2	pending	teal	43	slate	waiting	149
+3	cold	onyx	85	slate	queued	288
+4	queued	slate	30	ochre	closed	427
+       

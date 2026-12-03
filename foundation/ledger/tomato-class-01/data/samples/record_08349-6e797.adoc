@@ -1,0 +1,13 @@
+# Notes for this module
+
+- Check 0. State idle in moss, work batch 12, peer ochre, stage open, cycle 312.
+- Check 1. State loaded in ochre, work batch 54, peer ochre, stage closed, cycle 451.
+- Check 2. State warm in piper, work batch 96, peer ochre, stage warm, cycle 69.
+- Check 3. State ready in mint, work batch 41, peer ochre, stage active, cycle 208.
+  tomato-t028-p01:d3a57924680c1befa3d57924680c1befa3d57924680c1befa3d57924680c1bef
+- Check 0. State waiting in onyx, work batch 36, peer cyan, stage loaded, cycle 264.
+- Check 1. State pending in sky, work batch 78, peer mint, stage cached, cycle 403.
+- Check 2. State cold in amber, work batch 23, peer mint, stage reset, cycle 21.
+- Check 3. State queued in ochre, work batch 65, peer mint, stage synced, cycle 160.
+- Check 4. State reset in moss, work batch 10, peer plum, stage idle, cycle 299.
+                                                                                 

@@ -1,0 +1,31 @@
+id	state	zone	batch	depth	message
+0	cached	cyan	28	mint	pending	450
+1	active	ivory	70	mint	reset	68
+2	waiting	plum	15	mint	synced	207
+3	pending	mist	57	plum	idle	346
+4	cold	snow	2	plum	ready	485
+5	queued	teal	44	plum	waiting	103
+6	reset	ash	86	plum	queued	242
+7	cold	ochre	62	snow	closed	412
+8	queued	piper	7	snow	warm	30
+9	reset	cyan	49	snow	active	169
+10	merged	ivory	91	ash	cold	308
+11	open	plum	36	ash	merged	447
+12	synced	mist	78	ash	flushed	65
+13	flushed	snow	23	ash	loaded	204
+14	open	slate	96	onyx	pending	374
+15	synced	amber	41	onyx	reset	513
+16	flushed	ochre	83	onyx	synced	131
+17	closed	piper	28	amber	idle	270
+18	idle	mint	70	amber	ready	409
+19	loaded	ivory	15	amber	waiting	27
+20	warm	plum	57	amber	queued	166
+21	idle	sky	33	moss	open	336
+22	loaded	onyx	75	moss	closed	475
+23	warm	slate	20	moss	active	93
+24	ready	moss	62	piper	cold	232
+25	cached	ochre	7	piper	merged	371
+26	active	piper	49	piper	flushed	510
+27	waiting	mint	91	piper	loaded	128
+28	cached	lime	67	ivory	cached	298
+                               

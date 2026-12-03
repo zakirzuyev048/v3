@@ -1,0 +1,13 @@
+e0=flushed,ochre,1,cyan,loaded,320
+e1=closed,piper,43,mint,cached,459
+e2=idle,mint,85,mint,pending,77
+e3=loaded,ivory,30,mint,reset,216
+e4=warm,plum,72,mint,synced,355
+e5=ready,lime,17,plum,idle,494
+e6=cached,snow,59,plum,ready,112
+e7=warm,slate,35,plum,queued,282
+e8=ready,moss,77,snow,open,421
+e9=cached,ochre,22,snow,closed,39
+e10=active,piper,64,snow,warm,178
+e11=waiting,mint,9,snow,active,317
+               

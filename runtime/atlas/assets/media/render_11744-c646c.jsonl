@@ -1,0 +1,6 @@
+{"id":0,"state":"queued","zone":"lime","batch":12,"peer":"onyx","phase":"reset","cycle":60}
+{"id":1,"state":"reset","zone":"snow","batch":54,"peer":"onyx","phase":"synced","cycle":199}
+{"id":2,"state":"merged","zone":"teal","batch":96,"peer":"amber","phase":"idle","cycle":338}
+{"id":3,"state":"open","zone":"onyx","batch":41,"peer":"amber","phase":"ready","cycle":477}
+{"id":4,"state":"synced","zone":"sky","batch":83,"peer":"amber","phase":"waiting","cycle":95}
+                                             

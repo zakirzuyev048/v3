@@ -1,0 +1,9 @@
+id	state	zone	batch	depth	message
+0	active	cyan	53	moss	active	126
+1	waiting	ivory	95	piper	cold	265
+2	pending	mint	40	piper	merged	404
+3	cold	mist	82	piper	flushed	22
+4	queued	snow	27	piper	loaded	161
+5	reset	lime	69	ivory	cached	300
+6	merged	ash	14	ivory	pending	439
+                      

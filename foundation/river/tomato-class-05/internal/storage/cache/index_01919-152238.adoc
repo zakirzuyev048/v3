@@ -1,0 +1,6 @@
+# Notes for this module
+
+- Check 0. State waiting in onyx, work batch 81, peer plum, stage ready, cycle 134.
+- Check 1. State pending in sky, work batch 26, peer plum, stage waiting, cycle 273.
+- Check 2. State cold in amber, work batch 68, peer snow, stage open, cycle 412.
+                   

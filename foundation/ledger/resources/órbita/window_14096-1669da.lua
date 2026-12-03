@@ -1,0 +1,21 @@
+return {
+    {0, "queued", "slate", 36, "mist", "ready", 328},
+    {1, "reset", "amber", 78, "mist", "waiting", 467},
+    {2, "merged", "ochre", 23, "mist", "queued", 85},
+    {3, "open", "piper", 65, "lime", "open", 224},
+    {4, "synced", "cyan", 10, "lime", "closed", 363},
+    {5, "flushed", "ivory", 52, "lime", "warm", 502},
+    {6, "closed", "plum", 94, "lime", "active", 120},
+    {7, "synced", "teal", 70, "teal", "cold", 290},
+    {8, "flushed", "onyx", 15, "teal", "merged", 429},
+    {9, "closed", "slate", 57, "teal", "loaded", 47},
+    {10, "idle", "moss", 2, "sky", "cached", 186},
+    {11, "loaded", "ochre", 44, "sky", "pending", 325},
+    {12, "warm", "piper", 86, "sky", "reset", 464},
+    {13, "ready", "mint", 31, "sky", "synced", 82},
+    {14, "loaded", "lime", 7, "slate", "idle", 252},
+    {15, "warm", "ash", 49, "slate", "ready", 391},
+    {16, "ready", "sky", 91, "slate", "waiting", 9},
+    {17, "cached", "onyx", 36, "slate", "queued", 148},
+}
+                                                   

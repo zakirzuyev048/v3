@@ -1,0 +1,9 @@
+# Notes for this module
+
+- Check 0. State cold in amber, work batch 34, peer onyx, stage reset, cycle 506.
+- Check 1. State queued in ochre, work batch 76, peer onyx, stage synced, cycle 124.
+- Check 2. State reset in moss, work batch 21, peer amber, stage idle, cycle 263.
+- Check 3. State merged in cyan, work batch 63, peer amber, stage ready, cycle 402.
+- Check 4. State open in ivory, work batch 8, peer amber, stage waiting, cycle 20.
+- Check 5. State synced in mint, work batch 50, peer amber, stage queued, cycle 159.
+                                            

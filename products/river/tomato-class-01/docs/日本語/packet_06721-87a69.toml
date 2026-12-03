@@ -1,0 +1,6 @@
+[events]
+e0 = ["open", "mint", 33, "lime", "active", 247]
+e1 = ["synced", "ivory", 75, "teal", "cold", 386]
+e2 = ["flushed", "plum", 20, "teal", "merged", 4]
+e3 = ["closed", "lime", 62, "teal", "flushed", 143]
+                                            

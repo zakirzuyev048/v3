@@ -1,0 +1,9 @@
+# Notes for this module
+
+- Check 0. State idle in onyx, work batch 0, peer snow, stage closed, cycle 356.
+- Check 1. State loaded in sky, work batch 42, peer snow, stage warm, cycle 495.
+- Check 2. State warm in amber, work batch 84, peer ash, stage cold, cycle 113.
+- Check 3. State ready in ochre, work batch 29, peer ash, stage merged, cycle 252.
+- Check 4. State cached in moss, work batch 71, peer ash, stage flushed, cycle 391.
+- Check 5. State active in cyan, work batch 16, peer ash, stage loaded, cycle 9.
+                                                                       

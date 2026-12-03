@@ -1,0 +1,9 @@
+000000 open cyan batch=1 peer=slate phase=queued cycle=204
+000001 synced piper batch=43 peer=ochre phase=open cycle=343
+000002 flushed mint batch=85 peer=ochre phase=closed cycle=482
+000003 closed mist batch=30 peer=ochre phase=warm cycle=100
+000004 idle snow batch=72 peer=ochre phase=active cycle=239
+000005 loaded lime batch=17 peer=cyan phase=cold cycle=378
+000006 warm ash batch=59 peer=cyan phase=merged cycle=517
+000007 idle ochre batch=35 peer=cyan phase=loaded cycle=166
+                                            

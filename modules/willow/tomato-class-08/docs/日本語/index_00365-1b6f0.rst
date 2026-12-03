@@ -1,0 +1,14 @@
+# Notes for this module
+
+- Check 0. State idle in ash, work batch 79, peer ochre, stage closed, cycle 143.
+- Check 1. State loaded in teal, work batch 24, peer ochre, stage warm, cycle 282.
+- Check 2. State warm in onyx, work batch 66, peer ochre, stage active, cycle 421.
+- Check 3. State ready in slate, work batch 11, peer cyan, stage merged, cycle 39.
+- Check 4. State cached in amber, work batch 53, peer cyan, stage flushed, cycle 178.
+- Check 5. State active in ochre, work batch 95, peer cyan, stage loaded, cycle 317.
+- Check 6. State waiting in piper, work batch 40, peer mint, stage cached, cycle 456.
+- Check 7. State cached in plum, work batch 16, peer mint, stage pending, cycle 105.
+- Check 8. State active in lime, work batch 58, peer mint, stage reset, cycle 244.
+- Check 9. State waiting in ash, work batch 3, peer mint, stage synced, cycle 383.
+- Check 10. State pending in teal, work batch 45, peer plum, stage idle, cycle 1.
+                                                                              

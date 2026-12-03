@@ -1,0 +1,6 @@
+[events]
+e0 = ["synced", "slate", 35, "plum", "queued", 3]
+e1 = ["flushed", "moss", 77, "snow", "open", 142]
+e2 = ["closed", "cyan", 22, "snow", "closed", 281]
+e3 = ["idle", "ivory", 64, "snow", "warm", 420]
+ 

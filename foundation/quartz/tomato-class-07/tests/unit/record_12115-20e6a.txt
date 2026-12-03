@@ -1,0 +1,9 @@
+000000 warm plum batch=92 peer=amber phase=ready cycle=431
+000001 ready lime batch=37 peer=amber phase=waiting cycle=49
+000002 cached snow batch=79 peer=amber phase=queued cycle=188
+000003 active teal batch=24 peer=moss phase=open cycle=327
+000004 waiting onyx batch=66 peer=moss phase=closed cycle=466
+000005 pending sky batch=11 peer=moss phase=warm cycle=84
+000006 cold amber batch=53 peer=piper phase=cold cycle=223
+000007 waiting mint batch=29 peer=piper phase=merged cycle=393
+                             

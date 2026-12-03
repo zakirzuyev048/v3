@@ -1,0 +1,21 @@
+module.exports = [
+    [0, "closed", "piper", 82, "piper", "cold", 252],
+    [1, "idle", "mint", 27, "piper", "merged", 391],
+    [2, "loaded", "ivory", 69, "piper", "flushed", 9],
+    [3, "warm", "plum", 14, "piper", "loaded", 148],
+    [4, "ready", "lime", 56, "ivory", "cached", 287],
+    [5, "cached", "snow", 1, "ivory", "pending", 426],
+    [6, "active", "teal", 43, "ivory", "reset", 44],
+    [7, "ready", "moss", 19, "mist", "idle", 214],
+    [8, "cached", "ochre", 61, "mist", "ready", 353],
+    [9, "active", "piper", 6, "mist", "waiting", 492],
+    [10, "waiting", "mint", 48, "mist", "queued", 110],
+    [11, "pending", "ivory", 90, "lime", "open", 249],
+    [12, "cold", "plum", 35, "lime", "closed", 388],
+    [13, "queued", "lime", 77, "lime", "warm", 6],
+    [14, "pending", "onyx", 53, "lime", "active", 176],
+    [15, "cold", "slate", 95, "teal", "merged", 315],
+    [16, "queued", "moss", 40, "teal", "flushed", 454],
+    [17, "reset", "ochre", 82, "teal", "loaded", 72],
+];
+                             

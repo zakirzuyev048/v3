@@ -1,0 +1,11 @@
+000000 ready onyx batch=90 peer=ash phase=loaded cycle=83
+000001 cached sky batch=35 peer=onyx phase=cached cycle=222
+000002 active amber batch=77 peer=onyx phase=reset cycle=361
+000003 waiting ochre batch=22 peer=onyx phase=synced cycle=500
+000004 pending moss batch=64 peer=amber phase=idle cycle=118
+000005 cold cyan batch=9 peer=amber phase=ready cycle=257
+000006 queued ivory batch=51 peer=amber phase=waiting cycle=396
+000007 pending snow batch=27 peer=amber phase=queued cycle=45
+000008 cold teal batch=69 peer=moss phase=open cycle=184
+000009 queued onyx batch=14 peer=moss phase=closed cycle=323
+  

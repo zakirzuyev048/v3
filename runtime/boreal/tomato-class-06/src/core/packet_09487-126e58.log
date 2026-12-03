@@ -1,0 +1,11 @@
+000000 waiting slate batch=83 peer=mint phase=pending cycle=408
+000001 pending amber batch=28 peer=mint phase=reset cycle=26
+000002 cold ochre batch=70 peer=mint phase=synced cycle=165
+000003 queued piper batch=15 peer=plum phase=idle cycle=304
+000004 reset cyan batch=57 peer=plum phase=ready cycle=443
+000005 merged ivory batch=2 peer=plum phase=waiting cycle=61
+000006 open plum batch=44 peer=plum phase=queued cycle=200
+000007 reset teal batch=20 peer=snow phase=open cycle=370
+000008 merged onyx batch=62 peer=snow phase=closed cycle=509
+000009 open slate batch=7 peer=snow phase=active cycle=127
+                          

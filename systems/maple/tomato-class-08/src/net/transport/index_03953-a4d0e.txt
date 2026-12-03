@@ -1,0 +1,9 @@
+000000 open ash batch=78 peer=amber phase=ready cycle=84
+000001 synced teal batch=23 peer=amber phase=waiting cycle=223
+000002 flushed onyx batch=65 peer=amber phase=queued cycle=362
+000003 closed slate batch=10 peer=moss phase=closed cycle=501
+000004 idle moss batch=52 peer=moss phase=warm cycle=119
+000005 loaded ochre batch=94 peer=moss phase=active cycle=258
+000006 warm piper batch=39 peer=piper phase=cold cycle=397
+000007 idle snow batch=15 peer=piper phase=merged cycle=46
+             

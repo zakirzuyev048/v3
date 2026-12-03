@@ -1,0 +1,9 @@
+<records>
+  <event id="0" state="closed" zone="amber" batch="1" peer="ochre" phase="open" cycle="301"/>
+  <event id="1" state="idle" zone="ochre" batch="43" peer="ochre" phase="closed" cycle="440"/>
+  <event id="2" state="loaded" zone="moss" batch="85" peer="ochre" phase="warm" cycle="58"/>
+  <event id="3" state="warm" zone="cyan" batch="30" peer="ochre" phase="active" cycle="197"/>
+  <event id="4" state="ready" zone="ivory" batch="72" peer="cyan" phase="cold" cycle="336"/>
+  <event id="5" state="cached" zone="mint" batch="17" peer="cyan" phase="merged" cycle="475"/>
+</records>
+                                                                                         

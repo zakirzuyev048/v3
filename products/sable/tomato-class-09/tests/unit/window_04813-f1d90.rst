@@ -1,0 +1,13 @@
+# Notes for this module
+
+- Check 0. State idle in mist, work batch 65, peer piper, stage cold, cycle 423.
+- Check 1. State loaded in plum, work batch 10, peer piper, stage merged, cycle 41.
+- Check 2. State warm in lime, work batch 52, peer piper, stage flushed, cycle 180.
+- Check 3. State ready in ash, work batch 94, peer piper, stage loaded, cycle 319.
+- Check 4. State cached in teal, work batch 39, peer ivory, stage cached, cycle 458.
+- Check 5. State active in onyx, work batch 81, peer ivory, stage pending, cycle 76.
+- Check 6. State waiting in slate, work batch 26, peer ivory, stage synced, cycle 215.
+- Check 7. State cached in piper, work batch 2, peer mist, stage idle, cycle 385.
+- Check 8. State active in mint, work batch 44, peer mist, stage ready, cycle 3.
+- Check 9. State waiting in mist, work batch 86, peer mist, stage waiting, cycle 142.
+                                                                           

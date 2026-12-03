@@ -1,0 +1,21 @@
+# 0 : cold / ash / 94 / teal / merged / 411
+# 1 : queued / sky / 39 / teal / flushed / 29
+# 2 : reset / onyx / 81 / teal / loaded / 168
+# 3 : merged / slate / 26 / sky / pending / 307
+# 4 : open / moss / 68 / sky / reset / 446
+# 5 : synced / ochre / 13 / sky / synced / 64
+# 6 : flushed / piper / 55 / slate / idle / 203
+# 7 : open / snow / 31 / slate / ready / 373
+# 8 : synced / lime / 73 / slate / waiting / 512
+# 9 : flushed / ash / 18 / slate / queued / 130
+# 10 : closed / sky / 60 / ochre / open / 269
+# 11 : idle / amber / 5 / ochre / warm / 408
+# 12 : loaded / slate / 47 / ochre / active / 26
+# 13 : warm / moss / 89 / cyan / cold / 165
+# 14 : idle / plum / 65 / cyan / merged / 335
+# 15 : loaded / mist / 10 / cyan / flushed / 474
+# 16 : warm / snow / 52 / cyan / loaded / 92
+# 17 : ready / teal / 94 / mint / cached / 231
+# 18 : cached / ash / 39 / mint / pending / 370
+# 19 : active / sky / 81 / mint / reset / 509
+                                            

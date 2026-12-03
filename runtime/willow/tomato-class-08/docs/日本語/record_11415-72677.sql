@@ -1,0 +1,36 @@
+-- Event replay for the local fixture.
+insert into events values (0, 'flushed', 'amber', 71, 'onyx', 'cached', 252);
+insert into events values (1, 'closed', 'ochre', 16, 'onyx', 'pending', 391);
+insert into events values (2, 'idle', 'piper', 58, 'onyx', 'reset', 9);
+insert into events values (3, 'loaded', 'cyan', 3, 'onyx', 'synced', 148);
+insert into events values (4, 'warm', 'ivory', 45, 'amber', 'idle', 287);
+insert into events values (5, 'ready', 'plum', 87, 'amber', 'ready', 426);
+insert into events values (6, 'cached', 'mist', 32, 'amber', 'waiting', 44);
+insert into events values (7, 'warm', 'onyx', 8, 'amber', 'queued', 214);
+insert into events values (8, 'ready', 'slate', 50, 'moss', 'closed', 353);
+insert into events values (9, 'cached', 'amber', 92, 'moss', 'warm', 492);
+insert into events values (10, 'active', 'ochre', 37, 'moss', 'active', 110);
+insert into events values (11, 'waiting', 'piper', 79, 'piper', 'cold', 249);
+insert into events values (12, 'pending', 'cyan', 24, 'piper', 'merged', 388);
+insert into events values (13, 'cold', 'ivory', 66, 'piper', 'flushed', 6);
+insert into events values (14, 'waiting', 'ash', 42, 'piper', 'loaded', 176);
+insert into events values (15, 'pending', 'teal', 84, 'ivory', 'cached', 315);
+insert into events values (16, 'cold', 'onyx', 29, 'ivory', 'pending', 454);
+insert into events values (17, 'queued', 'slate', 71, 'ivory', 'synced', 72);
+insert into events values (18, 'reset', 'amber', 16, 'mist', 'idle', 211);
+insert into events values (19, 'merged', 'ochre', 58, 'mist', 'ready', 350);
+insert into events values (20, 'open', 'piper', 3, 'mist', 'waiting', 489);
+insert into events values (21, 'reset', 'plum', 76, 'mist', 'queued', 138);
+insert into events values (22, 'merged', 'lime', 21, 'lime', 'open', 277);
+insert into events values (23, 'open', 'ash', 63, 'lime', 'closed', 416);
+insert into events values (24, 'synced', 'teal', 8, 'lime', 'warm', 34);
+insert into events values (25, 'flushed', 'onyx', 50, 'lime', 'active', 173);
+insert into events values (26, 'closed', 'slate', 92, 'teal', 'merged', 312);
+insert into events values (27, 'idle', 'moss', 37, 'teal', 'flushed', 451);
+insert into events values (28, 'flushed', 'mint', 13, 'teal', 'loaded', 100);
+insert into events values (29, 'closed', 'mist', 55, 'sky', 'cached', 239);
+insert into events values (30, 'idle', 'snow', 0, 'sky', 'pending', 378);
+insert into events values (31, 'loaded', 'lime', 42, 'sky', 'reset', 517);
+insert into events values (32, 'warm', 'ash', 84, 'sky', 'synced', 135);
+insert into events values (33, 'ready', 'sky', 29, 'slate', 'idle', 274);
+        

@@ -1,0 +1,5 @@
+000000 active lime batch=93 peer=mint phase=cached cycle=509
+000001 waiting ash batch=38 peer=mint phase=pending cycle=127
+000002 pending teal batch=80 peer=mint phase=reset cycle=266
+000003 cold onyx batch=25 peer=mint phase=synced cycle=405
+                                           

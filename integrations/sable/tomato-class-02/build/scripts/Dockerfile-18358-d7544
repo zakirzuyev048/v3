@@ -1,0 +1,4 @@
+000000 merged piper batch=30 peer=plum phase=waiting cycle=422
+000001 open mint batch=72 peer=plum phase=queued cycle=40
+000002 synced ivory batch=17 peer=snow phase=open cycle=179
+            

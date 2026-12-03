@@ -1,0 +1,5 @@
+# Notes for this module
+
+- Check 0. State cached in mist, work batch 35, peer teal, stage cold, cycle 255.
+- Check 1. State active in snow, work batch 77, peer teal, stage merged, cycle 394.
+                                       

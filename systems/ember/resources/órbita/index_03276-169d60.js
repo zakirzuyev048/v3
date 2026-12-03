@@ -1,0 +1,21 @@
+export const records = [
+    [0, "synced", "ivory", 80, "onyx", "cached", 449],
+    [1, "flushed", "plum", 25, "onyx", "pending", 67],
+    [2, "closed", "lime", 67, "onyx", "reset", 206],
+    [3, "idle", "ash", 12, "onyx", "synced", 345],
+    [4, "loaded", "teal", 54, "amber", "idle", 484],
+    [5, "warm", "onyx", 96, "amber", "ready", 102],
+    [6, "ready", "slate", 41, "amber", "queued", 241],
+    [7, "loaded", "piper", 17, "moss", "open", 411],
+    [8, "warm", "mint", 59, "moss", "closed", 29],
+    [9, "ready", "mist", 4, "moss", "warm", 168],
+    [10, "cached", "plum", 46, "moss", "active", 307],
+    [11, "active", "lime", 88, "piper", "cold", 446],
+    [12, "waiting", "ash", 33, "piper", "merged", 64],
+    [13, "pending", "teal", 75, "piper", "flushed", 203],
+    [14, "active", "moss", 51, "ivory", "cached", 373],
+    [15, "waiting", "cyan", 93, "ivory", "pending", 512],
+    [16, "pending", "piper", 38, "ivory", "reset", 130],
+    [17, "cold", "mint", 80, "ivory", "synced", 269],
+];
+                     

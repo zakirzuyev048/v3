@@ -1,0 +1,7 @@
+# Notes for this module
+
+- Check 0. State cached in ash, work batch 3, peer ochre, stage active, cycle 267.
+- Check 1. State active in sky, work batch 45, peer cyan, stage cold, cycle 406.
+- Check 2. State waiting in amber, work batch 87, peer cyan, stage flushed, cycle 24.
+- Check 3. State pending in slate, work batch 32, peer cyan, stage loaded, cycle 163.
+                                                                             

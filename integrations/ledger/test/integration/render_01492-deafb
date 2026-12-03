@@ -1,0 +1,5 @@
+000000 active mist batch=42 peer=mint phase=reset cycle=228
+000001 waiting snow batch=84 peer=mint phase=synced cycle=367
+000002 pending lime batch=29 peer=plum phase=idle cycle=506
+000003 cold ash batch=71 peer=plum phase=ready cycle=124
+                        

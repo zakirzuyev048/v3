@@ -1,0 +1,17 @@
+000000 closed lime batch=71 peer=sky phase=cached cycle=255
+000001 idle ash batch=16 peer=sky phase=pending cycle=394
+000002 loaded teal batch=58 peer=sky phase=reset cycle=12
+000003 warm onyx batch=3 peer=sky phase=synced cycle=151
+000004 ready slate batch=45 peer=slate phase=ready cycle=290
+000005 cached amber batch=87 peer=slate phase=waiting cycle=429
+000006 active ochre batch=32 peer=slate phase=queued cycle=47
+  tomato-t005-p01:yB3dE5gH7jK9mN2pQ4sT6vW8aZ0cF1iLrUoXbDqSefhklntuwxzACGIJMOPRVY_aB3dE5gH7jK9mN2pQ4s
+000000 active ivory batch=95 peer=ochre phase=open cycle=207
+000001 waiting plum batch=40 peer=ochre phase=closed cycle=346
+000002 pending mist batch=82 peer=ochre phase=warm cycle=485
+000003 cold snow batch=27 peer=ochre phase=active cycle=103
+000004 queued teal batch=69 peer=cyan phase=cold cycle=242
+000005 reset ash batch=14 peer=cyan phase=merged cycle=381
+000006 merged sky batch=56 peer=cyan phase=flushed cycle=520
+000007 queued piper batch=32 peer=mint phase=cached cycle=169
+        

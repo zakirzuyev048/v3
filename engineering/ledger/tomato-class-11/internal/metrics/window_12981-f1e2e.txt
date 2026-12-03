@@ -1,0 +1,7 @@
+000000 cold piper batch=85 peer=piper phase=cold cycle=255
+000001 queued mint batch=30 peer=piper phase=merged cycle=394
+000002 reset ivory batch=72 peer=piper phase=flushed cycle=12
+000003 merged plum batch=17 peer=piper phase=loaded cycle=151
+000004 open lime batch=59 peer=ivory phase=cached cycle=290
+000005 synced snow batch=4 peer=ivory phase=pending cycle=429
+                           

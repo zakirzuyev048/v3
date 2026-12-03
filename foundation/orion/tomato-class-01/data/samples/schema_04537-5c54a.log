@@ -1,0 +1,5 @@
+000000 cached piper batch=80 peer=moss phase=warm cycle=147
+000001 active mint batch=25 peer=moss phase=active cycle=286
+000002 waiting mist batch=67 peer=piper phase=cold cycle=425
+000003 pending plum batch=12 peer=piper phase=merged cycle=43
+  

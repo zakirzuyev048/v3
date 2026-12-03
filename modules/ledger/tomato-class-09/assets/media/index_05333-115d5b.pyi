@@ -1,0 +1,20 @@
+RECORDS = (
+    (0, "cold", "mist", 3, "ivory", "cached", 422),
+    (1, "queued", "snow", 45, "ivory", "pending", 40),
+    (2, "reset", "lime", 87, "ivory", "reset", 179),
+    (3, "merged", "ash", 32, "ivory", "synced", 318),
+    (4, "open", "sky", 74, "mist", "idle", 457),
+    (5, "synced", "onyx", 19, "mist", "ready", 75),
+    (6, "flushed", "slate", 61, "mist", "queued", 214),
+    (7, "open", "ivory", 37, "lime", "open", 384),
+    (8, "synced", "mint", 79, "lime", "closed", 2),
+    (9, "flushed", "mist", 24, "lime", "warm", 141),
+    (10, "closed", "snow", 66, "lime", "active", 280),
+    (11, "idle", "teal", 11, "teal", "cold", 419),
+    (12, "loaded", "ash", 53, "teal", "merged", 37),
+    (13, "warm", "sky", 95, "teal", "flushed", 176),
+    (14, "idle", "piper", 71, "sky", "cached", 346),
+    (15, "loaded", "cyan", 16, "sky", "pending", 485),
+    (16, "warm", "ivory", 58, "sky", "reset", 103),
+)
+                                                  

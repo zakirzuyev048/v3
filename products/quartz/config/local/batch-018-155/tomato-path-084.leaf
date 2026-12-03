@@ -1,0 +1,9 @@
+000000 cached cyan batch=61 peer=sky phase=pending cycle=342
+000001 active ivory batch=6 peer=sky phase=reset cycle=481
+000002 waiting plum batch=48 peer=sky phase=synced cycle=99
+000003 pending mist batch=90 peer=slate phase=idle cycle=238
+000004 cold snow batch=35 peer=slate phase=ready cycle=377
+000005 queued teal batch=77 peer=slate phase=waiting cycle=516
+000006 reset ash batch=22 peer=slate phase=queued cycle=134
+000007 cold ochre batch=95 peer=ochre phase=closed cycle=304
+                                                 

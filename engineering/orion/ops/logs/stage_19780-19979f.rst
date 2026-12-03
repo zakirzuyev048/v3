@@ -1,0 +1,9 @@
+# Notes for this module
+
+- Check 0. State active in mint, work batch 94, peer onyx, stage pending, cycle 281.
+- Check 1. State waiting in mist, work batch 39, peer onyx, stage reset, cycle 420.
+- Check 2. State pending in plum, work batch 81, peer onyx, stage synced, cycle 38.
+- Check 3. State cold in lime, work batch 26, peer amber, stage idle, cycle 177.
+- Check 4. State queued in ash, work batch 68, peer amber, stage ready, cycle 316.
+- Check 5. State reset in teal, work batch 13, peer amber, stage waiting, cycle 455.
+ 

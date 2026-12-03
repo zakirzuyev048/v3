@@ -1,0 +1,9 @@
+events:
+  - {id: 0, state: pending, zone: onyx, batch: 30, peer: mint, phase: synced, cycle: 410}
+  - {id: 1, state: cold, zone: slate, batch: 72, peer: plum, phase: ready, cycle: 28}
+  - {id: 2, state: queued, zone: moss, batch: 17, peer: plum, phase: waiting, cycle: 167}
+  - {id: 3, state: reset, zone: ochre, batch: 59, peer: plum, phase: queued, cycle: 306}
+  - {id: 4, state: merged, zone: piper, batch: 4, peer: snow, phase: open, cycle: 445}
+  - {id: 5, state: open, zone: mint, batch: 46, peer: snow, phase: closed, cycle: 63}
+  - {id: 6, state: synced, zone: ivory, batch: 88, peer: snow, phase: warm, cycle: 202}
+                    

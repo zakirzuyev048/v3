@@ -1,0 +1,12 @@
+id,state,zone,batch,depth,message
+0,idle,piper,28,ochre,open,328
+1,loaded,cyan,70,ochre,closed,467
+2,warm,ivory,15,ochre,warm,85
+3,ready,plum,57,ochre,active,224
+4,cached,mist,2,cyan,cold,363
+5,active,snow,44,cyan,merged,502
+6,waiting,teal,86,cyan,flushed,120
+7,cached,amber,62,mint,cached,290
+8,active,ochre,7,mint,pending,429
+9,waiting,piper,49,mint,reset,47
+                           

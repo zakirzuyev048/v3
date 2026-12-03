@@ -1,0 +1,5 @@
+000000 merged slate batch=56 peer=snow phase=active cycle=509
+000001 open moss batch=1 peer=ash phase=cold cycle=127
+000002 synced ochre batch=43 peer=ash phase=merged cycle=266
+000003 flushed piper batch=85 peer=ash phase=flushed cycle=405
+                         

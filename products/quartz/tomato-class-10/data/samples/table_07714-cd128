@@ -1,0 +1,13 @@
+000000 closed ochre batch=56 peer=sky phase=synced cycle=198
+000001 idle piper batch=1 peer=slate phase=idle cycle=337
+000002 loaded cyan batch=43 peer=slate phase=ready cycle=476
+000003 warm ivory batch=85 peer=slate phase=waiting cycle=94
+000004 ready plum batch=30 peer=slate phase=queued cycle=233
+000005 cached mist batch=72 peer=ochre phase=open cycle=372
+000006 active snow batch=17 peer=ochre phase=closed cycle=511
+000007 ready slate batch=90 peer=ochre phase=active cycle=160
+000008 cached amber batch=35 peer=cyan phase=cold cycle=299
+000009 active ochre batch=77 peer=cyan phase=merged cycle=438
+000010 waiting piper batch=22 peer=cyan phase=flushed cycle=56
+000011 pending cyan batch=64 peer=cyan phase=loaded cycle=195
+              

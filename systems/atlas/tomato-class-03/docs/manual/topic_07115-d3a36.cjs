@@ -1,0 +1,21 @@
+module.exports = [
+    [0, "reset", "ivory", 39, "teal", "flushed", 120],
+    [1, "merged", "plum", 81, "teal", "loaded", 259],
+    [2, "open", "lime", 26, "sky", "cached", 398],
+    [3, "synced", "snow", 68, "sky", "pending", 16],
+    [4, "flushed", "teal", 13, "sky", "reset", 155],
+    [5, "closed", "onyx", 55, "sky", "synced", 294],
+    [6, "idle", "slate", 0, "slate", "ready", 433],
+    [7, "flushed", "piper", 73, "slate", "waiting", 82],
+    [8, "closed", "mint", 18, "slate", "queued", 221],
+    [9, "idle", "mist", 60, "ochre", "open", 360],
+    [10, "loaded", "plum", 5, "ochre", "closed", 499],
+    [11, "warm", "lime", 47, "ochre", "warm", 117],
+    [12, "ready", "ash", 89, "ochre", "active", 256],
+    [13, "cached", "teal", 34, "cyan", "cold", 395],
+    [14, "warm", "moss", 10, "cyan", "flushed", 44],
+    [15, "ready", "cyan", 52, "cyan", "loaded", 183],
+    [16, "cached", "piper", 94, "mint", "cached", 322],
+    [17, "active", "mint", 39, "mint", "pending", 461],
+];
+                                   

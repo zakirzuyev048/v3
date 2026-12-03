@@ -1,0 +1,13 @@
+e0=active,sky,40,moss,open,343
+e1=waiting,amber,82,moss,warm,482
+e2=pending,slate,27,moss,active,100
+e3=cold,moss,69,piper,cold,239
+e4=queued,cyan,14,piper,merged,378
+e5=reset,piper,56,piper,flushed,517
+e6=merged,mint,1,piper,loaded,135
+e7=queued,teal,74,ivory,cached,305
+e8=reset,ash,19,ivory,pending,444
+e9=merged,sky,61,ivory,reset,62
+e10=open,amber,6,mist,idle,201
+e11=synced,slate,48,mist,ready,340
+   

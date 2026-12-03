@@ -1,0 +1,7 @@
+# Notes for this module
+
+- Check 0. State pending in piper, work batch 55, peer piper, stage flushed, cycle 516.
+- Check 1. State cold in mint, work batch 0, peer piper, stage loaded, cycle 134.
+- Check 2. State queued in mist, work batch 42, peer ivory, stage cached, cycle 273.
+- Check 3. State reset in plum, work batch 84, peer ivory, stage pending, cycle 412.
+                                                                           

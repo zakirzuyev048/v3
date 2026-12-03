@@ -1,0 +1,11 @@
+id	state	zone	batch	depth	message
+0	cached	onyx	41	moss	active	211
+1	active	slate	83	piper	merged	350
+2	waiting	moss	28	piper	flushed	489
+3	pending	ochre	70	piper	loaded	107
+4	cold	piper	15	ivory	cached	246
+5	queued	mint	57	ivory	pending	385
+6	reset	ivory	2	ivory	reset	3
+7	cold	ash	75	ivory	synced	173
+8	queued	sky	20	mist	idle	312
+                 

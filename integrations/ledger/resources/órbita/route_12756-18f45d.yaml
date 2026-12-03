@@ -1,0 +1,6 @@
+events:
+  - {id: 0, state: active, zone: mist, batch: 54, peer: moss, phase: warm, cycle: 30}
+  - {id: 1, state: waiting, zone: snow, batch: 96, peer: moss, phase: active, cycle: 169}
+  - {id: 2, state: pending, zone: lime, batch: 41, peer: piper, phase: cold, cycle: 308}
+  - {id: 3, state: cold, zone: ash, batch: 83, peer: piper, phase: merged, cycle: 447}
+                                                             

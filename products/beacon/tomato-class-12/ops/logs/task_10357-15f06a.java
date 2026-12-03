@@ -1,0 +1,30 @@
+class Records {
+  static final Object[][] ROWS = {
+    new Object[] {0, "cold", "ash", 80, "plum", "queued", 236},
+    new Object[] {1, "queued", "sky", 25, "snow", "open", 375},
+    new Object[] {2, "reset", "onyx", 67, "snow", "closed", 514},
+    new Object[] {3, "merged", "slate", 12, "snow", "active", 132},
+    new Object[] {4, "open", "moss", 54, "ash", "cold", 271},
+    new Object[] {5, "synced", "ochre", 96, "ash", "merged", 410},
+    new Object[] {6, "flushed", "piper", 41, "ash", "flushed", 28},
+    new Object[] {7, "open", "snow", 17, "ash", "loaded", 198},
+    new Object[] {8, "synced", "lime", 59, "onyx", "cached", 337},
+    new Object[] {9, "flushed", "ash", 4, "onyx", "pending", 476},
+    new Object[] {10, "closed", "sky", 46, "onyx", "reset", 94},
+    new Object[] {11, "idle", "amber", 88, "amber", "idle", 233},
+    new Object[] {12, "loaded", "slate", 33, "amber", "ready", 372},
+    new Object[] {13, "warm", "moss", 75, "amber", "waiting", 511},
+    new Object[] {14, "idle", "plum", 51, "amber", "queued", 160},
+    new Object[] {15, "loaded", "mist", 93, "moss", "open", 299},
+    new Object[] {16, "warm", "snow", 38, "moss", "closed", 438},
+    new Object[] {17, "ready", "teal", 80, "moss", "warm", 56},
+    new Object[] {18, "cached", "ash", 25, "moss", "active", 195},
+    new Object[] {19, "active", "sky", 67, "piper", "cold", 334},
+    new Object[] {20, "waiting", "amber", 12, "piper", "flushed", 473},
+    new Object[] {21, "cached", "cyan", 85, "piper", "loaded", 122},
+    new Object[] {22, "active", "ivory", 30, "ivory", "cached", 261},
+    new Object[] {23, "waiting", "plum", 72, "ivory", "pending", 400},
+    new Object[] {24, "pending", "mist", 17, "ivory", "reset", 18},
+  };
+}
+                                                                 

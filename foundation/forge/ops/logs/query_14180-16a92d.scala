@@ -1,0 +1,36 @@
+object Records {
+  val rows = Seq(
+    (0, "active", "snow", 23, "mist", "ready", 412),
+    (1, "waiting", "teal", 65, "mist", "waiting", 30),
+    (2, "pending", "ash", 10, "mist", "queued", 169),
+    (3, "cold", "sky", 52, "lime", "open", 308),
+    (4, "queued", "amber", 94, "lime", "warm", 447),
+    (5, "reset", "slate", 39, "lime", "active", 65),
+    (6, "merged", "moss", 81, "teal", "cold", 204),
+    (7, "queued", "plum", 57, "teal", "merged", 374),
+    (8, "reset", "mist", 2, "teal", "flushed", 513),
+    (9, "merged", "snow", 44, "teal", "loaded", 131),
+    (10, "open", "teal", 86, "sky", "cached", 270),
+    (11, "synced", "ash", 31, "sky", "pending", 409),
+    (12, "flushed", "sky", 73, "sky", "reset", 27),
+    (13, "closed", "amber", 18, "slate", "idle", 166),
+    (14, "synced", "cyan", 91, "slate", "ready", 336),
+    (15, "flushed", "ivory", 36, "slate", "waiting", 475),
+    (16, "closed", "plum", 78, "slate", "queued", 93),
+    (17, "idle", "lime", 23, "ochre", "open", 232),
+    (18, "loaded", "snow", 65, "ochre", "closed", 371),
+    (19, "warm", "teal", 10, "ochre", "warm", 510),
+    (20, "ready", "onyx", 52, "ochre", "active", 128),
+    (21, "loaded", "ochre", 28, "cyan", "merged", 298),
+    (22, "warm", "piper", 70, "cyan", "flushed", 437),
+    (23, "ready", "mint", 15, "cyan", "loaded", 55),
+    (24, "cached", "ivory", 57, "mint", "cached", 194),
+    (25, "active", "plum", 2, "mint", "pending", 333),
+    (26, "waiting", "lime", 44, "mint", "reset", 472),
+    (27, "pending", "snow", 86, "mint", "synced", 90),
+    (28, "active", "slate", 62, "plum", "ready", 260),
+    (29, "waiting", "moss", 7, "plum", "waiting", 399),
+    (30, "pending", "ochre", 49, "plum", "queued", 17)
+  )
+}
+                

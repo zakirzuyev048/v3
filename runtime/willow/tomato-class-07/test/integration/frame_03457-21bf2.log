@@ -1,0 +1,7 @@
+000000 open onyx batch=67 peer=onyx phase=pending cycle=109
+000001 synced sky batch=12 peer=onyx phase=reset cycle=248
+000002 flushed amber batch=54 peer=amber phase=idle cycle=387
+000003 closed ochre batch=96 peer=amber phase=ready cycle=5
+000004 idle piper batch=41 peer=amber phase=waiting cycle=144
+000005 loaded cyan batch=83 peer=amber phase=queued cycle=283
+                                

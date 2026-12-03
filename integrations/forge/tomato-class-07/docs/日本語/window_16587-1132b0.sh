@@ -1,0 +1,56 @@
+#!/bin/sh
+set -eu
+# step 0: reset ivory batch 5 peer ochre phase open cycle 214
+# step 1: merged plum batch 47 peer ochre phase closed cycle 353
+# step 2: open lime batch 89 peer ochre phase warm cycle 492
+# step 3: synced snow batch 34 peer ochre phase active cycle 110
+# step 4: flushed teal batch 76 peer cyan phase cold cycle 249
+# step 5: closed onyx batch 21 peer cyan phase merged cycle 388
+# step 6: idle slate batch 63 peer cyan phase loaded cycle 6
+# step 7: flushed piper batch 39 peer mint phase cached cycle 176
+# step 8: closed mint batch 81 peer mint phase pending cycle 315
+# step 9: idle mist batch 26 peer mint phase reset cycle 454
+# step 10: loaded plum batch 68 peer mint phase synced cycle 72
+# step 11: warm lime batch 13 peer plum phase idle cycle 211
+# step 12: ready ash batch 55 peer plum phase ready cycle 350
+# step 13: cached teal batch 0 peer plum phase waiting cycle 489
+# step 14: warm moss batch 73 peer snow phase open cycle 138
+# step 15: ready cyan batch 18 peer snow phase closed cycle 277
+# step 16: cached piper batch 60 peer snow phase warm cycle 416
+# step 17: active mint batch 5 peer snow phase active cycle 34
+# step 18: waiting mist batch 47 peer ash phase cold cycle 173
+# step 19: pending plum batch 89 peer ash phase merged cycle 312
+# step 20: cold lime batch 34 peer ash phase flushed cycle 451
+# step 21: waiting amber batch 10 peer onyx phase cached cycle 100
+# step 22: pending slate batch 52 peer onyx phase pending cycle 239
+# step 23: cold moss batch 94 peer onyx phase reset cycle 378
+# step 24: queued cyan batch 39 peer onyx phase synced cycle 517
+# step 25: reset piper batch 81 peer amber phase idle cycle 135
+# step 26: merged mint batch 26 peer amber phase ready cycle 274
+# step 27: open mist batch 68 peer amber phase waiting cycle 413
+# step 28: reset ash batch 44 peer amber phase queued cycle 62
+# step 29: merged sky batch 86 peer moss phase open cycle 201
+# step 30: open amber batch 31 peer moss phase warm cycle 340
+# step 31: synced slate batch 73 peer moss phase active cycle 479
+# step 32: flushed moss batch 18 peer piper phase cold cycle 97
+# step 33: closed cyan batch 60 peer piper phase merged cycle 236
+# step 34: idle ivory batch 5 peer piper phase flushed cycle 375
+# step 35: flushed snow batch 78 peer piper phase loaded cycle 24
+# step 36: closed teal batch 23 peer ivory phase cached cycle 163
+# step 37: idle onyx batch 65 peer ivory phase pending cycle 302
+# step 38: loaded sky batch 10 peer ivory phase reset cycle 441
+# step 39: warm amber batch 52 peer mist phase idle cycle 59
+# step 40: ready ochre batch 94 peer mist phase ready cycle 198
+# step 41: cached moss batch 39 peer mist phase waiting cycle 337
+# step 42: warm plum batch 15 peer mist phase queued cycle 507
+# step 43: ready lime batch 57 peer lime phase open cycle 125
+# step 44: cached snow batch 2 peer lime phase closed cycle 264
+# step 45: active teal batch 44 peer lime phase warm cycle 403
+# step 46: waiting onyx batch 86 peer lime phase active cycle 21
+# step 47: pending sky batch 31 peer teal phase cold cycle 160
+# step 48: cold amber batch 73 peer teal phase flushed cycle 299
+# step 49: waiting mint batch 49 peer teal phase loaded cycle 469
+# step 50: pending ivory batch 91 peer sky phase cached cycle 87
+# step 51: cold plum batch 36 peer sky phase pending cycle 226
+:
+                                                          

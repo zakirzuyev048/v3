@@ -1,0 +1,5 @@
+000000 closed lime batch=52 peer=mist phase=waiting cycle=17
+000001 idle ash batch=94 peer=mist phase=queued cycle=156
+000002 loaded teal batch=39 peer=lime phase=open cycle=295
+000003 warm onyx batch=81 peer=lime phase=closed cycle=434
+                                        

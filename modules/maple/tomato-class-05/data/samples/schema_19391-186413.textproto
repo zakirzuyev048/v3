@@ -1,0 +1,12 @@
+000000 waiting ivory batch=93 peer=ash phase=flushed cycle=413
+000001 pending mint batch=38 peer=ash phase=loaded cycle=31
+000002 cold mist batch=80 peer=onyx phase=cached cycle=170
+000003 queued snow batch=25 peer=onyx phase=pending cycle=309
+000004 reset lime batch=67 peer=onyx phase=reset cycle=448
+000005 merged ash batch=12 peer=onyx phase=synced cycle=66
+000006 open sky batch=54 peer=amber phase=idle cycle=205
+000007 reset moss batch=30 peer=amber phase=waiting cycle=375
+000008 merged cyan batch=72 peer=amber phase=queued cycle=514
+000009 open ivory batch=17 peer=moss phase=open cycle=132
+000010 synced mint batch=59 peer=moss phase=closed cycle=271
+                                                         

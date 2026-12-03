@@ -1,0 +1,11 @@
+000000 cached piper batch=24 peer=plum phase=idle cycle=313
+000001 active mint batch=66 peer=plum phase=ready cycle=452
+000002 waiting mist batch=11 peer=plum phase=waiting cycle=70
+000003 pending plum batch=53 peer=plum phase=queued cycle=209
+000004 cold lime batch=95 peer=snow phase=open cycle=348
+000005 queued ash batch=40 peer=snow phase=closed cycle=487
+000006 reset teal batch=82 peer=snow phase=warm cycle=105
+000007 cold moss batch=58 peer=ash phase=cold cycle=275
+000008 queued cyan batch=3 peer=ash phase=merged cycle=414
+000009 reset piper batch=45 peer=ash phase=flushed cycle=32
+                                 

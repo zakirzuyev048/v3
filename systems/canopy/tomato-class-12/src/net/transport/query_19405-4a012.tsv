@@ -1,0 +1,9 @@
+id	state	zone	batch	depth	message
+0	idle	mist	10	ash	flushed	427
+1	loaded	plum	52	ash	loaded	45
+2	warm	lime	94	onyx	cached	184
+3	ready	ash	39	onyx	pending	323
+4	cached	teal	81	onyx	reset	462
+5	active	onyx	26	onyx	synced	80
+6	waiting	slate	68	amber	ready	219
+                      

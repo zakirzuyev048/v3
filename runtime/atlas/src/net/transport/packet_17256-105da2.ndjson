@@ -1,0 +1,5 @@
+{"id":0,"state":"loaded","zone":"snow","batch":92,"peer":"cyan","phase":"merged","cycle":362}
+{"id":1,"state":"warm","zone":"teal","batch":37,"peer":"cyan","phase":"flushed","cycle":501}
+{"id":2,"state":"ready","zone":"onyx","batch":79,"peer":"cyan","phase":"loaded","cycle":119}
+{"id":3,"state":"cached","zone":"sky","batch":24,"peer":"mint","phase":"cached","cycle":258}
+                                                  

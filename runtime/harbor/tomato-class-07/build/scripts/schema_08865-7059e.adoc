@@ -1,0 +1,6 @@
+# Notes for this module
+
+- Check 0. State open in moss, work batch 43, peer cyan, stage cold, cycle 307.
+- Check 1. State synced in ochre, work batch 85, peer cyan, stage merged, cycle 446.
+- Check 2. State flushed in piper, work batch 30, peer cyan, stage flushed, cycle 64.
+                                       

@@ -1,0 +1,12 @@
+[events]
+e0 = ["cached", "plum", 54, "amber", "ready", 60]
+e1 = ["active", "lime", 96, "amber", "waiting", 199]
+e2 = ["waiting", "ash", 41, "amber", "queued", 338]
+e3 = ["pending", "teal", 83, "moss", "open", 477]
+e4 = ["cold", "onyx", 28, "moss", "closed", 95]
+e5 = ["queued", "slate", 70, "moss", "active", 234]
+e6 = ["reset", "amber", 15, "piper", "cold", 373]
+e7 = ["cold", "mint", 88, "piper", "merged", 22]
+e8 = ["queued", "mist", 33, "piper", "flushed", 161]
+e9 = ["reset", "plum", 75, "piper", "loaded", 300]
+  

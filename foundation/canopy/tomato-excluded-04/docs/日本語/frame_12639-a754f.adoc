@@ -1,0 +1,5 @@
+# Notes for this module
+
+- Check 0. State waiting in snow, work batch 34, peer moss, stage closed, cycle 434.
+- Check 1. State pending in lime, work batch 76, peer moss, stage warm, cycle 52.
+                                                                         

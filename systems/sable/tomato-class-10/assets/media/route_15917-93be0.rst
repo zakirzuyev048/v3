@@ -1,0 +1,5 @@
+# Notes for this module
+
+- Check 0. State idle in cyan, work batch 14, peer sky, stage synced, cycle 65.
+- Check 1. State loaded in piper, work batch 56, peer slate, stage idle, cycle 204.
+                                       

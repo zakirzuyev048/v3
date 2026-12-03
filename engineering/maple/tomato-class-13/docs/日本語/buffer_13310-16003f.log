@@ -1,0 +1,9 @@
+000000 ready sky batch=26 peer=piper phase=flushed cycle=63
+000001 cached onyx batch=68 peer=piper phase=loaded cycle=202
+000002 active slate batch=13 peer=ivory phase=pending cycle=341
+000003 waiting moss batch=55 peer=ivory phase=reset cycle=480
+000004 pending ochre batch=0 peer=ivory phase=synced cycle=98
+000005 cold piper batch=42 peer=mist phase=idle cycle=237
+000006 queued mint batch=84 peer=mist phase=ready cycle=376
+000007 pending lime batch=60 peer=mist phase=waiting cycle=25
+                                        

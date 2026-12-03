@@ -1,0 +1,12 @@
+000000 active piper batch=9 peer=cyan phase=cold cycle=182
+000001 waiting mint batch=51 peer=cyan phase=merged cycle=321
+000002 pending ivory batch=93 peer=cyan phase=flushed cycle=460
+000003 cold plum batch=38 peer=cyan phase=loaded cycle=78
+000004 queued lime batch=80 peer=mint phase=cached cycle=217
+000005 reset snow batch=25 peer=mint phase=pending cycle=356
+000006 merged teal batch=67 peer=mint phase=reset cycle=495
+000007 queued moss batch=43 peer=plum phase=idle cycle=144
+000008 reset ochre batch=85 peer=plum phase=ready cycle=283
+000009 merged piper batch=30 peer=plum phase=waiting cycle=422
+000010 open mint batch=72 peer=plum phase=queued cycle=40
+             

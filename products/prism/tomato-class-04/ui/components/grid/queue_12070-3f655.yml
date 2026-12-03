@@ -1,0 +1,4 @@
+events:
+  - {id: 0, state: merged, zone: ochre, batch: 47, peer: amber, phase: ready, cycle: 386}
+  - {id: 1, state: open, zone: piper, batch: 89, peer: amber, phase: waiting, cycle: 4}
+                                       

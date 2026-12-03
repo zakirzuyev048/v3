@@ -1,0 +1,11 @@
+000000 loaded slate batch=16 peer=moss phase=closed cycle=507
+000001 warm moss batch=58 peer=moss phase=warm cycle=125
+000002 ready cyan batch=3 peer=moss phase=active cycle=264
+000003 cached piper batch=45 peer=piper phase=cold cycle=403
+000004 active mint batch=87 peer=piper phase=merged cycle=21
+000005 waiting mist batch=32 peer=piper phase=flushed cycle=160
+000006 pending plum batch=74 peer=piper phase=loaded cycle=299
+000007 active sky batch=50 peer=ivory phase=cached cycle=469
+000008 waiting amber batch=92 peer=ivory phase=reset cycle=87
+000009 pending slate batch=37 peer=ivory phase=synced cycle=226
+                                      

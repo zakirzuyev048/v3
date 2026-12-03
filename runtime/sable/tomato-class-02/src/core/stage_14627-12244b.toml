@@ -1,0 +1,9 @@
+[events]
+e0 = ["warm", "ochre", 82, "lime", "closed", 338]
+e1 = ["ready", "piper", 27, "lime", "warm", 477]
+e2 = ["cached", "cyan", 69, "lime", "active", 95]
+e3 = ["active", "ivory", 14, "teal", "cold", 234]
+e4 = ["waiting", "plum", 56, "teal", "merged", 373]
+e5 = ["pending", "mist", 1, "teal", "flushed", 512]
+e6 = ["cold", "snow", 43, "teal", "loaded", 130]
+                                                 

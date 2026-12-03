@@ -1,0 +1,4 @@
+events:
+  - {id: 0, state: merged, zone: slate, batch: 77, peer: ivory, phase: synced, cycle: 78}
+  - {id: 1, state: open, zone: moss, batch: 22, peer: mist, phase: idle, cycle: 217}
+                                 

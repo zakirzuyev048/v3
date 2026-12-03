@@ -1,0 +1,6 @@
+000000 synced slate batch=90 peer=amber phase=ready cycle=520
+000001 flushed moss batch=35 peer=amber phase=waiting cycle=138
+000002 closed cyan batch=77 peer=amber phase=queued cycle=277
+000003 idle ivory batch=22 peer=moss phase=open cycle=416
+000004 loaded mint batch=64 peer=moss phase=closed cycle=34
+            

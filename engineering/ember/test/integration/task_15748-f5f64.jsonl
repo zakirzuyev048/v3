@@ -1,0 +1,4 @@
+{"id":0,"state":"active","zone":"onyx","batch":39,"peer":"sky","phase":"pending","cycle":417}
+{"id":1,"state":"waiting","zone":"slate","batch":81,"peer":"sky","phase":"synced","cycle":35}
+{"id":2,"state":"pending","zone":"amber","batch":26,"peer":"slate","phase":"idle","cycle":174}
+    

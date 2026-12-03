@@ -1,0 +1,9 @@
+[events]
+e0 = ["cached", "ash", 66, "plum", "ready", 361]
+e1 = ["active", "sky", 11, "plum", "waiting", 500]
+e2 = ["waiting", "amber", 53, "snow", "open", 118]
+e3 = ["pending", "slate", 95, "snow", "closed", 257]
+e4 = ["cold", "moss", 40, "snow", "warm", 396]
+e5 = ["queued", "cyan", 82, "snow", "active", 14]
+e6 = ["reset", "piper", 27, "ash", "cold", 153]
+            

@@ -1,0 +1,14 @@
+000000 loaded onyx batch=72 peer=mint phase=synced cycle=264
+000001 warm slate batch=17 peer=plum phase=ready cycle=403
+000002 ready moss batch=59 peer=plum phase=waiting cycle=21
+000003 cached ochre batch=4 peer=plum phase=queued cycle=160
+000004 active piper batch=46 peer=snow phase=open cycle=299
+000005 waiting mint batch=88 peer=snow phase=closed cycle=438
+000006 pending ivory batch=33 peer=snow phase=warm cycle=56
+000007 active ash batch=9 peer=snow phase=active cycle=226
+000008 waiting sky batch=51 peer=ash phase=cold cycle=365
+000009 pending onyx batch=93 peer=ash phase=merged cycle=504
+000010 cold slate batch=38 peer=ash phase=loaded cycle=122
+000011 queued moss batch=80 peer=onyx phase=cached cycle=261
+000012 reset ochre batch=25 peer=onyx phase=pending cycle=400
+                                

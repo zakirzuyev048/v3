@@ -1,0 +1,6 @@
+# Notes for this module
+
+- Check 0. State open in piper, work batch 57, peer teal, stage flushed, cycle 471.
+- Check 1. State synced in cyan, work batch 2, peer teal, stage loaded, cycle 89.
+- Check 2. State flushed in ivory, work batch 44, peer sky, stage cached, cycle 228.
+                  

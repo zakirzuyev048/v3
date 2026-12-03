@@ -1,0 +1,4 @@
+{"events":[
+{"id":0,"state":"idle","zone":"amber","batch":80,"peer":"moss","phase":"warm","cycle":480},{"id":1,"state":"loaded","zone":"slate","batch":25,"peer":"moss","phase":"active","cycle":98}
+]}
+                                                             

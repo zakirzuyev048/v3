@@ -1,0 +1,21 @@
+RECORDS = [
+    [0, "open", "mint", 53, "cyan", "merged", 323],
+    [1, "synced", "ivory", 95, "cyan", "flushed", 462],
+    [2, "flushed", "plum", 40, "cyan", "loaded", 80],
+    [3, "closed", "lime", 82, "mint", "cached", 219],
+    [4, "idle", "ash", 27, "mint", "pending", 358],
+    [5, "loaded", "teal", 69, "mint", "reset", 497],
+    [6, "warm", "onyx", 14, "mint", "synced", 115],
+    [7, "idle", "cyan", 87, "plum", "ready", 285],
+    [8, "loaded", "piper", 32, "plum", "waiting", 424],
+    [9, "warm", "mint", 74, "plum", "queued", 42],
+    [10, "ready", "mist", 19, "snow", "open", 181],
+    [11, "cached", "plum", 61, "snow", "closed", 320],
+    [12, "active", "lime", 6, "snow", "warm", 459],
+    [13, "waiting", "ash", 48, "snow", "active", 77],
+    [14, "cached", "slate", 24, "ash", "merged", 247],
+    [15, "active", "moss", 66, "ash", "flushed", 386],
+    [16, "waiting", "cyan", 11, "ash", "loaded", 4],
+    [17, "pending", "piper", 53, "onyx", "cached", 143],
+].freeze
+                    

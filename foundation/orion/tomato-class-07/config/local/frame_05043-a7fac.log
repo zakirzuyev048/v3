@@ -1,0 +1,9 @@
+000000 warm piper batch=4 peer=piper phase=flushed cycle=132
+000001 ready mint batch=46 peer=piper phase=loaded cycle=271
+000002 cached ivory batch=88 peer=ivory phase=cached cycle=410
+000003 active plum batch=33 peer=ivory phase=pending cycle=28
+000004 waiting lime batch=75 peer=ivory phase=reset cycle=167
+000005 pending snow batch=20 peer=ivory phase=synced cycle=306
+000006 cold teal batch=62 peer=mist phase=idle cycle=445
+000007 waiting moss batch=38 peer=mist phase=waiting cycle=94
+        

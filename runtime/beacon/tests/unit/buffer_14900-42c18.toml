@@ -1,0 +1,10 @@
+[events]
+e0 = ["active", "cyan", 64, "lime", "active", 90]
+e1 = ["waiting", "ivory", 9, "teal", "cold", 229]
+e2 = ["pending", "mint", 51, "teal", "merged", 368]
+e3 = ["cold", "mist", 93, "teal", "flushed", 507]
+e4 = ["queued", "snow", 38, "teal", "loaded", 125]
+e5 = ["reset", "lime", 80, "sky", "cached", 264]
+e6 = ["merged", "ash", 25, "sky", "pending", 403]
+e7 = ["queued", "ochre", 1, "sky", "synced", 52]
+          

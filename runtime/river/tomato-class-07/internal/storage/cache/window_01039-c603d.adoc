@@ -1,0 +1,7 @@
+# Notes for this module
+
+- Check 0. State waiting in slate, work batch 74, peer cyan, stage loaded, cycle 296.
+- Check 1. State pending in amber, work batch 19, peer mint, stage cached, cycle 435.
+- Check 2. State cold in ochre, work batch 61, peer mint, stage pending, cycle 53.
+- Check 3. State queued in piper, work batch 6, peer mint, stage reset, cycle 192.
+      

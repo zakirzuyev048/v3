@@ -1,0 +1,5 @@
+# Notes for this module
+
+- Check 0. State flushed in snow, work batch 31, peer snow, stage closed, cycle 478.
+- Check 1. State closed in teal, work batch 73, peer snow, stage warm, cycle 96.
+                           

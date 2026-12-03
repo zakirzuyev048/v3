@@ -1,0 +1,7 @@
+000000 warm ochre batch=28 peer=ivory phase=pending cycle=356
+000001 ready piper batch=70 peer=ivory phase=reset cycle=495
+000002 cached cyan batch=15 peer=ivory phase=synced cycle=113
+000003 active ivory batch=57 peer=mist phase=idle cycle=252
+000004 waiting plum batch=2 peer=mist phase=ready cycle=391
+000005 pending mist batch=44 peer=mist phase=waiting cycle=9
+                              

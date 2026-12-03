@@ -1,0 +1,9 @@
+000000 loaded lime batch=33 peer=sky phase=cached cycle=405
+000001 warm ash batch=75 peer=sky phase=pending cycle=23
+000002 ready sky batch=20 peer=sky phase=reset cycle=162
+000003 cached onyx batch=62 peer=sky phase=synced cycle=301
+000004 active slate batch=7 peer=slate phase=ready cycle=440
+000005 waiting moss batch=49 peer=slate phase=waiting cycle=58
+000006 pending ochre batch=91 peer=slate phase=queued cycle=197
+000007 active mist batch=67 peer=ochre phase=open cycle=367
+                      

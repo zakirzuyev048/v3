@@ -1,0 +1,8 @@
+000000 loaded amber batch=0 peer=plum phase=waiting cycle=392
+000001 warm ochre batch=42 peer=plum phase=queued cycle=10
+000002 ready piper batch=84 peer=snow phase=open cycle=149
+000003 cached cyan batch=29 peer=snow phase=closed cycle=288
+000004 active ivory batch=71 peer=snow phase=warm cycle=427
+000005 waiting plum batch=16 peer=snow phase=active cycle=45
+000006 pending mist batch=58 peer=ash phase=cold cycle=184
+                     
